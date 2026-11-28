@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-28T22:14:36.002852+00:00",
+ "updated": "2026-11-28T23:09:13.333145+00:00",
  "items": [
+  {
+   "title": "דיווח: איראן השתמשה בסטארלינק כדי לתקוף כוחות אמריקאיים",
+   "link": "https://www.maariv.co.il/breaking-news/article-1393217",
+   "source": "מעריב מבזקים",
+   "ts": "2026-11-28T22:53:55+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "צה\"ל ידע ש\"אוהלי חיזבאללה\" הם מוצב מבוצר בשטח ישראל - אך נתניהו בלם את פינויו | חשיפה",
+   "link": "https://www.ynet.co.il/news/article/yokra14972692",
+   "source": "ynet",
+   "ts": "2026-11-28T22:00:00+00:00",
+   "cat": "leb"
+  },
   {
    "title": "איראן השתמשה במערכת של מאסק נגד כוחות ארה\"ב",
    "link": "https://www.walla.co.il/news/world/383963502",
@@ -2785,20 +2799,6 @@
    "link": "https://www.maariv.co.il/news/politics/article-1389101",
    "source": "מעריב",
    "ts": "2026-11-16T13:40:02+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "טיבי קרא לחקור את רה\"מ, זיני והמפכ\"ל: \"יש מאפיה בי-ם\". גולן לאיזנקוט: \"זכור את גנץ\"",
-   "link": "https://www.ynet.co.il/news/article/hyk00pd0zx",
-   "source": "ynet",
-   "ts": "2026-11-16T13:38:54+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "\"השתלטו על מסגדים, קידמו הפיכה\": המהלך הנפיץ בממלכה שאיראן תוקפת",
-   "link": "https://www.ynet.co.il/news/article/byhwvdu0me",
-   "source": "ynet",
-   "ts": "2026-11-16T13:36:36+00:00",
    "cat": "iran"
   }
  ]
