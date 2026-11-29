@@ -1,6 +1,41 @@
 {
- "updated": "2026-11-29T19:35:40.362320+00:00",
+ "updated": "2026-11-29T20:28:07.361882+00:00",
  "items": [
+  {
+   "title": "למרות החשש: ישראל תאפשר כניסה של גורמים זרים לתוך רצועת עזה",
+   "link": "https://www.maariv.co.il/news/politics/article-1393598",
+   "source": "מעריב",
+   "ts": "2026-11-29T20:14:50+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "הפיילוט הראשון בעזה יוצא לדרך: הקבינט החליט על כניסתו של הכוח הבינלאומי",
+   "link": "https://www.maariv.co.il/breaking-news/article-1393595",
+   "source": "מעריב מבזקים",
+   "ts": "2026-11-29T20:04:11+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "\"האסימון נפל לי. תפרו לך תיק\": נצ\"מ מועלם חשף את גרסתו לשיחה עם המפכ\"ל ולעימות עם השב\"כ",
+   "link": "https://www.ynet.co.il/news/article/rkyu6yc1xx",
+   "source": "ynet",
+   "ts": "2026-11-29T20:03:54+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "הקבינט אישר לכוח הבינלאומי להיכנס לעזה",
+   "link": "https://www.walla.co.il/news/military/383963687",
+   "source": "וואלה",
+   "ts": "2026-11-29T19:59:46+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "אחרי הלחץ האמריקני הכבד: הקבינט החליט לאפשר לכוח הבינ\"ל להיכנס לעזה",
+   "link": "https://www.ynet.co.il/news/article/rjgzz11cj7g",
+   "source": "ynet",
+   "ts": "2026-11-29T19:54:17+00:00",
+   "cat": "gaza"
+  },
   {
    "title": "חמאס נגד עבאס: ההודעה החריגה שפרסם ארגון הטרור נגדו מנהיג מפלגת רע\"ם",
    "link": "https://www.maariv.co.il/breaking-news/article-1393581",
@@ -2764,41 +2799,6 @@
    "link": "https://www.maariv.co.il/breaking-news/article-1389515",
    "source": "מעריב מבזקים",
    "ts": "2026-11-17T14:57:59+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "דיווח באיראן: תקיפות אמריקאיות באי קשם",
-   "link": "https://www.maariv.co.il/breaking-news/article-1389465",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-17T13:27:07+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "סוכל \"פיגוע איראני\" ביוון, טראמפ לא שלל תרחיש \"פצצה מלוכלכת\" נגד DC: \"הם מטורפים\"",
-   "link": "https://www.ynet.co.il/news/article/rj5l0ik0fe",
-   "source": "ynet",
-   "ts": "2026-11-17T13:04:28+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "התכנית החריגה של איראן להתנקשות ביוון - סוכלה",
-   "link": "https://www.walla.co.il/news/world/383961804",
-   "source": "וואלה",
-   "ts": "2026-11-17T12:37:33+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "בצה\"ל מזהירים: תקיפה באיראן עלולה לפתוח חזית נוספת",
-   "link": "https://www.maariv.co.il/news/military/article-1389409",
-   "source": "מעריב",
-   "ts": "2026-11-17T11:00:31+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "שגריר ישראל לשעבר מזהיר מעימות עם איראן: \"בסוף זה יגיע לפיצוץ בצורה זו או אחרת\"",
-   "link": "https://www.maariv.co.il/news/military/article-1389396",
-   "source": "מעריב",
-   "ts": "2026-11-17T10:32:05+00:00",
    "cat": "iran"
   }
  ]
