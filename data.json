@@ -1,6 +1,27 @@
 {
- "updated": "2026-11-29T17:03:47.081622+00:00",
+ "updated": "2026-11-29T17:53:37.190730+00:00",
  "items": [
+  {
+   "title": "המפכ\"ל פנה לנתניהו נגד בן גביר: \"תיגרם פגיעה בביטחון הפנים\"",
+   "link": "https://www.maariv.co.il/news/law/article-1393554",
+   "source": "מעריב",
+   "ts": "2026-11-29T17:45:17+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "\"העיר האמירתית\" בעזה חוזרת לשולחן - וישראל ניצבת בפני הכרעה",
+   "link": "https://www.maariv.co.il/news/military/article-1393542",
+   "source": "מעריב",
+   "ts": "2026-11-29T17:10:37+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "תנו לכפר עזה לחיות בצל הזיכרון",
+   "link": "https://www.ynet.co.il/news/article/ryvc8ctkml",
+   "source": "ynet",
+   "ts": "2026-11-29T17:02:57+00:00",
+   "cat": "gaza"
+  },
   {
    "title": "בכיר בחמאס משתלח במנסור עבאס: \"פלסטיני שמכר את נשמתו לשטן\"",
    "link": "https://www.ynet.co.il/news/article/b1tzi6tkxe",
@@ -2779,27 +2800,6 @@
    "source": "ynet",
    "ts": "2026-11-17T08:48:30+00:00",
    "cat": "intel"
-  },
-  {
-   "title": "נכות נדירה נקבעה לחייל שחזר מעזה עם פוסט-טראומה",
-   "link": "https://www.walla.co.il/news/israel/383961758",
-   "source": "וואלה",
-   "ts": "2026-11-17T07:59:11+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "32 חודשים לא מספיקים: שלוש הדרישות של הרמטכ\"ל מהממשלה הבאה",
-   "link": "https://www.maariv.co.il/news/military/article-1389327",
-   "source": "מעריב",
-   "ts": "2026-11-17T07:41:33+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "המשוואה החדשה של איראן: תקפו מתקן אמריקני בגלל \"הפרת המרחב האווירי\"",
-   "link": "https://www.ynet.co.il/news/article/bk800rdtcgl",
-   "source": "ynet",
-   "ts": "2026-11-17T07:19:26+00:00",
-   "cat": "iran"
   }
  ]
 }
