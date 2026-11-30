@@ -1,6 +1,34 @@
 {
- "updated": "2026-11-29T23:56:58.758297+00:00",
+ "updated": "2026-11-30T06:44:47.426058+00:00",
  "items": [
+  {
+   "title": "מרד במאגה: בעלי הברית של טראמפ יוצאים נגדו בגלל איראן",
+   "link": "https://www.maariv.co.il/news/world/article-1393649",
+   "source": "מעריב",
+   "ts": "2026-11-30T06:02:15+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "איראן ניסתה למקש את מצר הורמוז - ארה\"ב הגיבה בתקיפה",
+   "link": "https://www.maariv.co.il/news/world/article-1393634",
+   "source": "מעריב",
+   "ts": "2026-11-30T05:18:47+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "ההצבעה הסתיימה, הפצע נותר פתוח: המאבק בניר עוז וכפר עזה",
+   "link": "https://www.maariv.co.il/news/israel/article-1393584",
+   "source": "מעריב",
+   "ts": "2026-11-30T04:00:41+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "ארה\"ב: השמדנו כלי שיט איראני שניסה להטמין מוקשים במצר הורמוז",
+   "link": "https://www.ynet.co.il/news/article/hymtbpqj7g",
+   "source": "ynet",
+   "ts": "2026-11-30T03:08:56+00:00",
+   "cat": "iran"
+  },
   {
    "title": "גדעון סער מברך את מפלגות הימין בספרד: \"מקווה לשיקום היחסים עם ישראל\"",
    "link": "https://www.maariv.co.il/breaking-news/article-1393622",
@@ -2772,34 +2800,6 @@
    "source": "ynet",
    "ts": "2026-11-17T16:34:55+00:00",
    "cat": "intel"
-  },
-  {
-   "title": "ירי, גז מדמיע וניתוק מאינטרנט: המשטר באיראן בבהלה - בגלל עיר אחת",
-   "link": "https://www.maariv.co.il/news/world/article-1389551",
-   "source": "מעריב",
-   "ts": "2026-11-17T16:17:57+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "תקיפה באי קשאם באיראן, רשת ביטחונית אמריקאית נפלה - הכאוס התחיל",
-   "link": "https://www.maariv.co.il/news/world/article-1389538",
-   "source": "מעריב",
-   "ts": "2026-11-17T15:52:58+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הקומבינה הדיפלומטית של ישראל: מעבר ארז ייפתח - אבל לא לעזה",
-   "link": "https://www.maariv.co.il/news/military/article-1389533",
-   "source": "מעריב",
-   "ts": "2026-11-17T15:37:39+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "ישראל נגד צרפת: הקרב על החלל שמותיר יוניפי\"ל בלבנון - והאפשרויות שנבחנות",
-   "link": "https://www.ynet.co.il/news/article/sy1xr1qrzx",
-   "source": "ynet",
-   "ts": "2026-11-17T15:26:06+00:00",
-   "cat": "leb"
   }
  ]
 }
