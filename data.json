@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-01T09:07:36.861445+00:00",
+ "updated": "2026-12-02T06:52:09.421184+00:00",
  "items": [
+  {
+   "title": "חלוקת התיקים: נקבעו הח\"כים שישמשו כשר להגנת הסביבה וסגן שר החוץ",
+   "link": "https://www.maariv.co.il/breaking-news/article-1394469",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-02T06:37:53+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "הכטב\"ם האיראני שפגע בבסיס האמריקני: איש לא זיהה אותו",
+   "link": "https://www.maariv.co.il/news/world/article-1394466",
+   "source": "מעריב",
+   "ts": "2026-12-02T06:25:52+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "המצור של טראמפ לא עובד כפי שחשבו: איראן מצאה דרך להרוויח מתחת לאף של ארה\"ב",
+   "link": "https://www.maariv.co.il/news/world/article-1394454",
+   "source": "מעריב",
+   "ts": "2026-12-02T05:46:33+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "לבנון עולה בלהבות: תומכי חיזבאללה נוהרים לרחובות, חייל לבנוני נדרס למוות",
+   "link": "https://www.maariv.co.il/news/world/article-1394401",
+   "source": "מעריב",
+   "ts": "2026-12-01T20:16:45+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "פיתח אמצעי לחימה: סגן ראש המערך האווירי של חמאס חוסל בחאן יונס",
+   "link": "https://www.maariv.co.il/breaking-news/article-1394385",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-01T19:21:11+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "ביירות בוערת: ההחלטה שהרתיחה את חיזבאללה - והעימות עם ממשלת לבנון",
+   "link": "https://www.ynet.co.il/news/article/rywr2u317g",
+   "source": "ynet",
+   "ts": "2026-12-01T17:40:45+00:00",
+   "cat": "leb"
+  },
   {
    "title": "אחרי הכחשות צה\"ל: תחקיר הרמטכ\"ל מאשר את חשיפת מעריב",
    "link": "https://www.maariv.co.il/news/military/article-1394129",
@@ -2758,48 +2800,6 @@
    "source": "מעריב מבזקים",
    "ts": "2026-11-18T07:12:48+00:00",
    "cat": "gov"
-  },
-  {
-   "title": "27 שנות מאסר לפקיסטני שתכנן לחסל את טראמפ בשליחות איראן - והטעות שהפילה אותו",
-   "link": "https://www.maariv.co.il/news/world/article-1389713",
-   "source": "מעריב",
-   "ts": "2026-11-18T07:01:35+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "ההפסד של טראמפ הפך להזדמנות של איראן - זה התכנון שלה",
-   "link": "https://www.maariv.co.il/news/world/article-1389669",
-   "source": "מעריב",
-   "ts": "2026-11-18T00:44:47+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "דיווח: איראן הקשיחה עמדות אחרי הבחירות ומתכננת הסלמה",
-   "link": "https://www.walla.co.il/news/world/383961882",
-   "source": "וואלה",
-   "ts": "2026-11-17T23:01:02+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הוועדה שתדון בביטול אזרחות למחבלים: גדעון סער מינה יו\"ר חדש",
-   "link": "https://www.maariv.co.il/breaking-news/article-1389630",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-17T20:07:22+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "דיווח: חקירת זיני סיכנה מקורות מודיעיניים של שב\"כ - ומה אמר המפכ\"ל לשוטרים?",
-   "link": "https://www.ynet.co.il/news/article/rkzltmqcgx",
-   "source": "ynet",
-   "ts": "2026-11-17T19:49:42+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "ההודעה של זיני לא תנקה את הכתם מהשב\"כ",
-   "link": "https://www.ynet.co.il/news/article/b1cbqxcrge",
-   "source": "ynet",
-   "ts": "2026-11-17T19:35:10+00:00",
-   "cat": "intel"
   }
  ]
 }
