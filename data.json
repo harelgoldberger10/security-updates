@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-02T06:52:09.421184+00:00",
+ "updated": "2026-12-03T08:24:39.058816+00:00",
  "items": [
+  {
+   "title": "בעיתון של חיזבאללה חוששים: לבנון רוצה להוציא את הארגון מחוץ לחוק",
+   "link": "https://www.maariv.co.il/news/world/article-1394876",
+   "source": "מעריב",
+   "ts": "2026-12-03T07:15:38+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "חמישה נעצרו בחשד לגניבות כלי רכב - אחד מהם פעיל חמאס",
+   "link": "https://www.maariv.co.il/news/law/article-1394848",
+   "source": "מעריב",
+   "ts": "2026-12-03T05:50:29+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "הסתבכות במצר הורמוז: טראמפ מאבד כטב\"מים בקצב מסחרר, נתניהו לוחץ להסלמה - ובוושינגטון מהססים",
+   "link": "https://www.maariv.co.il/news/world/article-1394846",
+   "source": "מעריב",
+   "ts": "2026-12-03T05:39:52+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "אתגר השחיקה - והלקחים מלבנון: תמונת המצב בעזה, רגע לפני כניסת הכוח הבינ\"ל",
+   "link": "https://www.ynet.co.il/news/article/s1coq11ry7e",
+   "source": "ynet",
+   "ts": "2026-12-03T05:26:53+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "המספרים שהפנטגון מסתיר: הנזק האמיתי שספגה ארה\"ב בקרב על הורמוז",
+   "link": "https://www.ynet.co.il/news/article/rjyohec1ql",
+   "source": "ynet",
+   "ts": "2026-12-03T01:15:31+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "שותים קפה מול ספינה שעולה באש: שגרת המלחמה בהורמוז - והתיעודים",
+   "link": "https://www.ynet.co.il/news/article/rknf00p6yme",
+   "source": "ynet",
+   "ts": "2026-12-02T18:38:08+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "הכוננות בצה\"ל גבוהה, אבל בארה\"ב יותר: מאחורי הקלעים של המתיחות עם איראן",
+   "link": "https://www.ynet.co.il/news/article/sjt3hqay7e",
+   "source": "ynet",
+   "ts": "2026-12-02T16:31:11+00:00",
+   "cat": "iran"
+  },
   {
    "title": "חלוקת התיקים: נקבעו הח\"כים שישמשו כשר להגנת הסביבה וסגן שר החוץ",
    "link": "https://www.maariv.co.il/breaking-news/article-1394469",
@@ -2750,55 +2799,6 @@
    "link": "https://www.maariv.co.il/news/politics/article-1389814",
    "source": "מעריב",
    "ts": "2026-11-18T10:38:01+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "אחרי איזנקוט: גם נפתלי בנט מקבל תדריך ביטחוני מנתניהו",
-   "link": "https://www.maariv.co.il/breaking-news/article-1389805",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-18T10:23:43+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "חשוד נעצר במעורבות בפיגוע סמוך ליריחו: נחקר בידי המשטרה והשב\"כ",
-   "link": "https://www.maariv.co.il/breaking-news/article-1389767",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-18T08:51:40+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "תושבי עוטף עזה נדהמו מהתוכנית של המדינה: \"לא נסכים\"",
-   "link": "https://www.maariv.co.il/news/israel/article-1389743",
-   "source": "מעריב",
-   "ts": "2026-11-18T08:17:21+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "צה\"ל השמיד מנהרת חיזבאללה בהר דב; בתוכה אותרו חדרי פיקוד ושהייה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1389735",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-18T07:57:19+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "בשליחות איראן: אנשי דת תאילנדים תכננו פיגוע בשגרירות ישראל בבנגקוק",
-   "link": "https://www.ynet.co.il/news/article/sk2e4p5rzl",
-   "source": "ynet",
-   "ts": "2026-11-18T07:52:56+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "איראן הקשיחה עמדות במו\"מ אחרי מפלת טראמפ בבחירות האמצע: \"הביטחון עלה\"",
-   "link": "https://www.ynet.co.il/news/article/ry6bstcazg",
-   "source": "ynet",
-   "ts": "2026-11-18T07:30:37+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "ישראל כ\"ץ: \"במקרה של התלקחות הזירות, צה\"ל ערוך לתמרון ולכיבוש שטחים נוספים\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1389717",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-18T07:12:48+00:00",
    "cat": "gov"
   }
  ]
