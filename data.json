@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-03T08:24:39.058816+00:00",
+ "updated": "2026-12-04T06:52:49.859098+00:00",
  "items": [
+  {
+   "title": "חיזבאללה החדש? ארגון הגרילה הפרו-איראני שצומח בדרום סוריה",
+   "link": "https://www.ynet.co.il/news/article/bjnbhf6yxl",
+   "source": "ynet",
+   "ts": "2026-12-04T06:25:30+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "איראן מאיימת מתמיד - וחלון ההזדמנויות מצטמצם",
+   "link": "https://www.walla.co.il/news/israel/383964355",
+   "source": "וואלה",
+   "ts": "2026-12-04T03:51:02+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "\"זעם שוטף את לבנון\": ליל פרעות נוסף של תומכי חיזבאללה - וסרטון שמעורר סערה",
+   "link": "https://www.ynet.co.il/news/article/sjzb115yeql",
+   "source": "ynet",
+   "ts": "2026-12-04T02:25:02+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "המרצה שהוריד את הכיפה, היהודי מטהרן: הצעירים שנאבקים באנטישמיות",
+   "link": "https://www.ynet.co.il/news/article/rj7kmfylxl",
+   "source": "ynet",
+   "ts": "2026-12-03T23:29:47+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "בפנים גלויות, עם פצעי עינויים: \"אני איראני, אוהב את ישראל ותומך בהפלת המשטר\"",
+   "link": "https://www.ynet.co.il/news/article/skozp00a1xl",
+   "source": "ynet",
+   "ts": "2026-12-03T22:01:00+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "לידיעת הממשלה החדשה: עזה לא מחכה",
+   "link": "https://www.ynet.co.il/news/article/yokra14978426",
+   "source": "ynet",
+   "ts": "2026-12-03T22:00:00+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "איראן הביאה את המלחמה לרחובות אירופה - והעירה את הענק הרדום | עמית יגור",
+   "link": "https://www.maariv.co.il/news/opinions/article-1395192",
+   "source": "מעריב",
+   "ts": "2026-12-03T18:29:49+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "מפקד חיל הים הסורי נהרג - ונחשפה הנוכחות הצבאית בסעודיה",
+   "link": "https://www.maariv.co.il/news/world/article-1395187",
+   "source": "מעריב",
+   "ts": "2026-12-03T17:55:29+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "מתקפה דרמטית של החות'ים: מפקד חיל הים הסורי נהרג בסעודיה",
+   "link": "https://www.ynet.co.il/news/article/ryhr7f1lqe",
+   "source": "ynet",
+   "ts": "2026-12-03T16:36:04+00:00",
+   "cat": "syr"
+  },
   {
    "title": "בעיתון של חיזבאללה חוששים: לבנון רוצה להוציא את הארגון מחוץ לחוק",
    "link": "https://www.maariv.co.il/news/world/article-1394876",
@@ -2737,69 +2800,6 @@
    "source": "ynet",
    "ts": "2026-11-18T16:01:37+00:00",
    "cat": "gaza"
-  },
-  {
-   "title": "צה\"ל ושב\"כ חיסלו שני מפקדי מחלקה בחמאס בתקיפות ברצועת עזה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1389925",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-18T15:11:45+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "מנהיג בקהילה היהודית שקשור לתעשיות ביטחוניות: \"זה היעד של החוליה האיראנית ביוון\"",
-   "link": "https://www.ynet.co.il/news/article/skymcmiazl",
-   "source": "ynet",
-   "ts": "2026-11-18T14:28:20+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "להשמדת תשתיות טרור של חמאס: צה\"ל ושב\"כ פתחו בפעילות ממוקדת במרכז עזה",
-   "link": "https://www.ynet.co.il/news/article/hyeuzejame",
-   "source": "ynet",
-   "ts": "2026-11-18T14:24:42+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "בנט זומן ל\"עדכון ביטחוני\" אצל נתניהו; מבהיר: \"לא אשב תחתיו\"",
-   "link": "https://www.walla.co.il/news/politics/383961979",
-   "source": "וואלה",
-   "ts": "2026-11-18T13:25:53+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "החוק לשלילת זכויות מחבר כנסת בגין אי-הכרה בחמאס כארגון טרור אושר בטרומית: \"זה אבסורד\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1389858",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-18T12:22:17+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "בצל האיום האיראני: הבכיר בצבא ארה\"ב שמגיע לביקור בישראל",
-   "link": "https://www.walla.co.il/news/military/383961963",
-   "source": "וואלה",
-   "ts": "2026-11-18T11:48:04+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "מועצת השלום של טראמפ: נתניהו וחמאס נתקעו, האש עלולה להתחדש",
-   "link": "https://www.walla.co.il/news/world/383961962",
-   "source": "וואלה",
-   "ts": "2026-11-18T11:34:21+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "מאיה קיי זועמת: \"מאחלת לכם מוות בייסורים קשים\"",
-   "link": "https://www.walla.co.il/celebs/local-news/383961953",
-   "source": "וואלה",
-   "ts": "2026-11-18T10:55:42+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "בנט דוחף לאחדות, בגוש השינוי מטילים ספק בכוונותיו - ואז הגיעה הפגישה עם נתניהו",
-   "link": "https://www.maariv.co.il/news/politics/article-1389814",
-   "source": "מעריב",
-   "ts": "2026-11-18T10:38:01+00:00",
-   "cat": "gov"
   }
  ]
 }
