@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-05T20:57:36.365556+00:00",
+ "updated": "2026-12-06T02:09:51.241097+00:00",
  "items": [
+  {
+   "title": "האג פינת עזה",
+   "link": "https://www.ynet.co.il/news/article/yokra14980474",
+   "source": "ynet",
+   "ts": "2026-12-05T22:04:00+00:00",
+   "cat": "gaza"
+  },
   {
    "title": "\"נמנע פיגוע גדול\": חגורות נפץ אותרו על גופות המחבלים בסוריה | תיעוד החיסול",
    "link": "https://www.ynet.co.il/news/article/48ltoc90u",
@@ -2792,13 +2799,6 @@
    "link": "https://www.ynet.co.il/news/article/sjwhr00hczx",
    "source": "ynet",
    "ts": "2026-11-19T14:08:48+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הסיכויים לתקיפה באיראן גוברים - והצעד החריג במטוס הנשיאותי",
-   "link": "https://www.maariv.co.il/news/military/article-1390249",
-   "source": "מעריב",
-   "ts": "2026-11-19T13:15:42+00:00",
    "cat": "iran"
   }
  ]
