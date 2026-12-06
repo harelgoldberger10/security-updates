@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-06T10:19:32.490085+00:00",
+ "updated": "2026-12-06T18:47:48.780262+00:00",
  "items": [
+  {
+   "title": "בתנאי שיעטו חיג'אב - ועד 70 סמ\"ק: איראן תאפשר לנשים להוציא רישיון לאופנוע",
+   "link": "https://www.ynet.co.il/news/article/hkultzmxqg",
+   "source": "ynet",
+   "ts": "2026-12-06T18:18:09+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "ההזנקה הזריזה ואתגר מזג האוויר: כך חוסל ראש הזרוע הצבאית של חמאס | פרטים חדשים",
+   "link": "https://www.ynet.co.il/news/article/ryvcpgmlmg",
+   "source": "ynet",
+   "ts": "2026-12-06T16:26:14+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "הנז\"א נקבע ברגע האחרון: הטייס שחיסל את רמטכ\"ל חמאס חושף",
+   "link": "https://www.walla.co.il/news/military/383964805",
+   "source": "וואלה",
+   "ts": "2026-12-06T16:05:00+00:00",
+   "cat": "gaza"
+  },
   {
    "title": "כמו שהרעדנו את ביירות: ידיעת הזהב הגיעה ואז הפצצה חדרה לחלון המגדל",
    "link": "https://www.maariv.co.il/news/military/article-1395780",
@@ -2779,27 +2800,6 @@
    "source": "מעריב",
    "ts": "2026-11-19T18:25:59+00:00",
    "cat": "idf"
-  },
-  {
-   "title": "\"הדרך עוברת בלוע של רובה\": מגזין הילדים של חיזבאללה נחשף",
-   "link": "https://www.maariv.co.il/news/military/article-1390360",
-   "source": "מעריב",
-   "ts": "2026-11-19T18:21:00+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "לאחר הזימון של ליברמן: הצעד ה\"מפתיע\" של הרמטכ\"ל",
-   "link": "https://www.walla.co.il/news/politics/383962264",
-   "source": "וואלה",
-   "ts": "2026-11-19T18:18:53+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "נתניהו לוחץ לאור ירוק לתקוף באיראן; טראמפ: לא ממהר, נראה ב-2027",
-   "link": "https://www.ynet.co.il/news/article/hkeqfqncfg",
-   "source": "ynet",
-   "ts": "2026-11-19T18:07:34+00:00",
-   "cat": "iran"
   }
  ]
 }
