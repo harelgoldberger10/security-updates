@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-06T02:09:51.241097+00:00",
+ "updated": "2026-12-06T10:19:32.490085+00:00",
  "items": [
+  {
+   "title": "כמו שהרעדנו את ביירות: ידיעת הזהב הגיעה ואז הפצצה חדרה לחלון המגדל",
+   "link": "https://www.maariv.co.il/news/military/article-1395780",
+   "source": "מעריב",
+   "ts": "2026-12-06T09:30:49+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "עוד יורש חוסל, אך חמאס לא מתמוטט במהרה",
+   "link": "https://www.ynet.co.il/news/article/rkxaroggqx",
+   "source": "ynet",
+   "ts": "2026-12-06T09:22:48+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "צה\"ל מאשר: ראש הזרוע הצבאית של חמאס חוסל",
+   "link": "https://www.maariv.co.il/breaking-news/article-1395740",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-06T07:50:11+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "המטוס האמריקאי נפל ליד איראן - והחשד מביך במיוחד",
+   "link": "https://www.maariv.co.il/news/world/article-1395735",
+   "source": "מעריב",
+   "ts": "2026-12-06T07:42:22+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "מחמאס ועד סוריה ולבנון: הפרשנים מנתחים את האתגרים של צה\"ל",
+   "link": "https://www.maariv.co.il/news/military/article-1395731",
+   "source": "מעריב",
+   "ts": "2026-12-06T07:28:51+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "צילמו אתרים תמורת כסף: שישה ישראלים, אחד מהם חייל, נעצרו בחשד לריגול לאיראן",
+   "link": "https://www.ynet.co.il/news/article/bku8vkzg7g",
+   "source": "ynet",
+   "ts": "2026-12-06T07:12:27+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "שלג במפלס העליון של החרמון: האתר פתוח ללא תשלום, הרכבל מושבת",
+   "link": "https://www.maariv.co.il/breaking-news/article-1395705",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-06T06:21:38+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "המפקד הבכיר שנשאר בצללים: חוסל ראש הזרוע הצבאית של חמאס",
+   "link": "https://www.ynet.co.il/news/article/sjshn8geqe",
+   "source": "ynet",
+   "ts": "2026-12-06T05:59:37+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "ארה\"ב חוקרת: מטוס הקרב הופל מעל הורמוז כתוצאה מ\"אש ידידותית\"",
+   "link": "https://www.ynet.co.il/news/article/b1qkf00zlqg",
+   "source": "ynet",
+   "ts": "2026-12-06T05:42:51+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "הבכיר שהותקף ברצועת עזה: נאפז סביח, ראש הזרוע הצבאית של חמאס",
+   "link": "https://www.maariv.co.il/breaking-news/article-1395686",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-06T05:10:00+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "\"שמענו את הכדורים והמשכנו להסתער\": השקט השברירי בסוריה, וקולות הקשר מהקרב מול המחבלים",
+   "link": "https://www.ynet.co.il/news/article/yokra14980457",
+   "source": "ynet",
+   "ts": "2026-12-06T04:44:33+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "המלכוד הישראלי בדרום סוריה",
+   "link": "https://www.ynet.co.il/news/article/bk97zgmlml",
+   "source": "ynet",
+   "ts": "2026-12-06T03:31:00+00:00",
+   "cat": "syr"
+  },
   {
    "title": "האג פינת עזה",
    "link": "https://www.ynet.co.il/news/article/yokra14980474",
@@ -2715,90 +2799,6 @@
    "link": "https://www.ynet.co.il/news/article/hkeqfqncfg",
    "source": "ynet",
    "ts": "2026-11-19T18:07:34+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "חיל האוויר תקף בלבנון: חיזבאללה חזר לאתר הטילים שהופצץ במלחמה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1390357",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-19T17:59:44+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "אביגדור ליברמן זימן את הרמטכ\"ל אייל זמיר לדיון חסוי בוועדת המשנה למודיעין של ועדת החוץ והביטחון",
-   "link": "https://www.maariv.co.il/breaking-news/article-1390348",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-19T17:42:12+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "חמאס ניסה לשקם מנהרה שחצתה את הקו הצהוב - צה\"ל פעל להשמדתה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1390345",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-19T17:32:15+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "זיני התבזה, סולברג גונן ונתניהו ניהל את הקמפיין",
-   "link": "https://www.walla.co.il/news/opinions/383962176",
-   "source": "וואלה",
-   "ts": "2026-11-19T16:47:03+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "האיום הכימי והביולוגי לא מחייב בינתיים תקיפה באיראן",
-   "link": "https://www.ynet.co.il/news/article/byhi6p2rgl",
-   "source": "ynet",
-   "ts": "2026-11-19T16:09:55+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "חיל הים נערך למלחמה באיראן: תזוזת הכוחות כבר יצאה לדרך",
-   "link": "https://www.maariv.co.il/news/military/article-1390305",
-   "source": "מעריב",
-   "ts": "2026-11-19T15:31:22+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "בזמן המלחמה באיראן: שיבוש במערכות המודיעין של ארה\"ב גרם לשיתוק של ימים",
-   "link": "https://www.maariv.co.il/news/world/article-1390300",
-   "source": "מעריב",
-   "ts": "2026-11-19T15:12:13+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "“אלוהים, זו טהרן”: טייסי ה-B-2 חושפים את רגעי התקיפה באיראן",
-   "link": "https://www.walla.co.il/news/military/383962243",
-   "source": "וואלה",
-   "ts": "2026-11-19T14:50:00+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "בישראל מעריכים שכך תפתח המלחמה עם איראן: \"משום מקום\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1390293",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-19T14:49:09+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הממשלה בעיראק בצעד חסר תקדים נגד חיזבאללה",
-   "link": "https://www.walla.co.il/news/politics/383962242",
-   "source": "וואלה",
-   "ts": "2026-11-19T14:44:34+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "את האזעקה לא נשמע: הציבור יגלה על תקיפה באיראן בדרך אחרת",
-   "link": "https://www.maariv.co.il/news/military/article-1390283",
-   "source": "מעריב",
-   "ts": "2026-11-19T14:23:43+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "טיל חות'י פגע בגורד השחקים הגבוה בריאד; מחאה נדירה באיראן: \"מוות לדיקטטור!\" | תיעוד",
-   "link": "https://www.ynet.co.il/news/article/sjwhr00hczx",
-   "source": "ynet",
-   "ts": "2026-11-19T14:08:48+00:00",
    "cat": "iran"
   }
  ]
