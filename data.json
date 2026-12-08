@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-07T22:49:18.539409+00:00",
+ "updated": "2026-12-08T07:55:34.602744+00:00",
  "items": [
+  {
+   "title": "לאחר שהכריז \"עלה בידי\": השב\"כ יציע לגדי איזנקוט לעזוב את ביתו | בלעדי",
+   "link": "https://www.maariv.co.il/news/military/article-1396408",
+   "source": "מעריב",
+   "ts": "2026-12-08T04:00:40+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "חיזבאללה ביקש מאיראן דבר אחד - ובישראל כבר נערכים לאפשרות שיסורב| אבי אשכנזי",
+   "link": "https://www.maariv.co.il/news/military/article-1396395",
+   "source": "מעריב",
+   "ts": "2026-12-08T04:00:40+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "בצבא ארה\"ב נערכו ל\"מבצע משמעותי\" באיראן - ונבלמו: \"אין אסטרטגיה\"",
+   "link": "https://www.ynet.co.il/news/article/rykqx24gxl",
+   "source": "ynet",
+   "ts": "2026-12-08T01:10:06+00:00",
+   "cat": "iran"
+  },
   {
    "title": "שר האוצר האמריקאי: \"איראן תאבד את כל הכנסותיה מנפט עד סוף השנה\"",
    "link": "https://www.maariv.co.il/breaking-news/article-1396438",
@@ -2778,27 +2799,6 @@
    "link": "https://www.maariv.co.il/breaking-news/article-1390535",
    "source": "מעריב מבזקים",
    "ts": "2026-11-20T14:15:45+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "דיווח ב-CBS: \"ישראל וארה\"ב שוקלות מתקפה נגד איראן בטווח הזמן הקרוב\"",
-   "link": "https://www.ynet.co.il/news/article/byhnq6aagl",
-   "source": "ynet",
-   "ts": "2026-11-20T12:57:22+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "המרדף לא עצר: צה\"ל ממשיך לסגור חשבון ברצועת עזה על טבח ה-7.10",
-   "link": "https://www.maariv.co.il/news/military/article-1390520",
-   "source": "מעריב",
-   "ts": "2026-11-20T12:43:07+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "דיווח: ישראל וארה\"ב נערכות לאפשרות של מתקפה נוספת באיראן",
-   "link": "https://www.walla.co.il/news/world/383962325",
-   "source": "וואלה",
-   "ts": "2026-11-20T12:36:48+00:00",
    "cat": "iran"
   }
  ]
