@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-08T20:00:18.957351+00:00",
+ "updated": "2026-12-09T04:45:32.969112+00:00",
  "items": [
+  {
+   "title": "\"יש לנו עסק עם פסיכופתים\": התרחיש שמטריד את צה\"ל לקראת עימות נוסף עם איראן | אבי אשכנזי",
+   "link": "https://www.maariv.co.il/news/opinions/article-1396766",
+   "source": "מעריב",
+   "ts": "2026-12-09T04:00:44+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "מה באמת קורה באיראן והאם טראמפ יסכים לתקיפה | עם רון בן ישי",
+   "link": "https://www.ynet.co.il/news/theheadline/article/hf1m7i4ai",
+   "source": "ynet",
+   "ts": "2026-12-09T03:00:00+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "בטהרן מנסים ללמוד איך לקרוא את איזנקוט",
+   "link": "https://www.ynet.co.il/news/article/sjumi6rg7l",
+   "source": "ynet",
+   "ts": "2026-12-09T02:25:00+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "תקרית חמורה בקו הצהוב בעזה: מ\"פ בגבעתי דרך את נשקו בעימות עם חייליו",
+   "link": "https://www.ynet.co.il/news/article/byxqgyugxx",
+   "source": "ynet",
+   "ts": "2026-12-08T20:13:59+00:00",
+   "cat": "gaza"
+  },
   {
    "title": "\"יותר מ-4,500 ק\"מ\": הבכיר האיראני בהצהרה שמציבה את אירופה על הכוונת",
    "link": "https://www.maariv.co.il/news/world/article-1396703",
@@ -2771,34 +2799,6 @@
    "link": "https://www.maariv.co.il/breaking-news/article-1390566",
    "source": "מעריב מבזקים",
    "ts": "2026-11-20T18:00:24+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "טראמפ על איראן: \"הם רוצים הסכם, אבל לא כזה שמקובל עליי\"",
-   "link": "https://www.walla.co.il/news/world/383962340",
-   "source": "וואלה",
-   "ts": "2026-11-20T17:42:10+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "טראמפ במסיבת העיתונאים: \"בקרוב מחירי הדלק ירדו. זה תלוי באיראן\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1390562",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-20T17:32:30+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "טראמפ במסיבת העיתונאים: \"איראן רוצים לעשות הסכם, אבל לא הסכם שמקובל עלי\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1390561",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-20T17:31:04+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "טראמפ: \"איראן רוצה הסכם, אבל לא כזה שמקובל עליי. הם מקשקשים כבר 51 שנה\"",
-   "link": "https://www.ynet.co.il/news/article/b1fn00apafl",
-   "source": "ynet",
-   "ts": "2026-11-20T17:04:05+00:00",
    "cat": "iran"
   }
  ]
