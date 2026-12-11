@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-10T07:54:13.389715+00:00",
+ "updated": "2026-12-11T00:58:54.021757+00:00",
  "items": [
+  {
+   "title": "שר החוץ יאיר לפיד שוחח עם מרקו רוביו - השניים סיכמו להיפגש בקרוב",
+   "link": "https://www.maariv.co.il/breaking-news/article-1397566",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-10T23:00:28+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "אחרי האמירויות: גם שר החוץ של בחריין שוחח עם יאיר לפיד",
+   "link": "https://www.maariv.co.il/breaking-news/article-1397562",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-10T22:23:08+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "יאיר לפיד שוחח עם שר החוץ של האמירויות - והוזמן לביקור רשמי",
+   "link": "https://www.maariv.co.il/breaking-news/article-1397553",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-10T21:37:11+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "נתניהו ב\"פטריוטים\": \"הם ינסו לפטר את גופמן וזיני ולסגור את ערוץ 14\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1397549",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-10T21:20:19+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "בסוף הדרך: התפתחות מפתיעה בין ישראל כ\"ץ לרמטכ\"ל אייל זמיר - \"תודה לך\"",
+   "link": "https://www.maariv.co.il/news/military/article-1397530",
+   "source": "מעריב",
+   "ts": "2026-12-10T20:26:08+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "בתי כנסת, שגרירות ישראל ויעדים יהודיים על הכוונת: התכניות של איראן באירופה נחשפות",
+   "link": "https://www.maariv.co.il/news/world/article-1397409",
+   "source": "מעריב",
+   "ts": "2026-12-10T16:18:45+00:00",
+   "cat": "iran"
+  },
   {
    "title": "הבכיר האיראני שאיים על גדי איזנקוט ונגע בנקודה הכי רגישה: \"שלא תתחרט\"",
    "link": "https://www.maariv.co.il/news/world/article-1397205",
@@ -2757,48 +2799,6 @@
    "link": "https://www.maariv.co.il/breaking-news/article-1390731",
    "source": "מעריב מבזקים",
    "ts": "2026-11-21T15:10:55+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הפגישה החריגה שיזם סולברג, ועמדת חוקרי הצוות המיוחד - בניגוד לדעת זיני",
-   "link": "https://www.ynet.co.il/news/article/bjmfjmjkxl",
-   "source": "ynet",
-   "ts": "2026-11-21T15:02:08+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "המחיר של תקיפה באיראן: התחזית שמפחידה את בריטניה",
-   "link": "https://www.maariv.co.il/news/world/article-1390718",
-   "source": "מעריב",
-   "ts": "2026-11-21T14:46:45+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "סגן שר החוץ האיראני: משלחת מקטאר ביקרה בטהרן וקיימה עמנו שיחות",
-   "link": "https://www.maariv.co.il/breaking-news/article-1390720",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-21T14:28:58+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "בלב קנדה: התכנון לחגוג את מתקפת 7 באוקטובר - והקשר האיראני המדאיג",
-   "link": "https://www.maariv.co.il/news/world/article-1390712",
-   "source": "מעריב",
-   "ts": "2026-11-21T14:28:41+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "מכה לאיראן: המעוז העיראקי שנלקח ממנה בלי שנורתה ירייה | עמית יגור",
-   "link": "https://www.maariv.co.il/news/opinions/article-1390711",
-   "source": "מעריב",
-   "ts": "2026-11-21T14:13:55+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "צבא איראן טוען ששיגר טיל שגרם נזק למטוס אמריקאי - ואילץ אותו לנחיתת חירום",
-   "link": "https://www.maariv.co.il/breaking-news/article-1390706",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-21T13:41:35+00:00",
    "cat": "iran"
   }
  ]
