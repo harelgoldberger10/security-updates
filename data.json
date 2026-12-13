@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-12T08:19:16.979198+00:00",
+ "updated": "2026-12-13T00:20:57.307904+00:00",
  "items": [
+  {
+   "title": "גרמניה בירכה את ממשלת איזנקוט - ודרשה \"לשפר את המצב בעזה וביו\"ש\"",
+   "link": "https://www.ynet.co.il/news/article/hyl7mzjlqg",
+   "source": "ynet",
+   "ts": "2026-12-12T22:03:31+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "צה\"ל: חיל הים חיסל שני מחבלים שהפרו את הסגר הימי בדרום רצועת עזה",
+   "link": "https://www.maariv.co.il/breaking-news/article-1397973",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-12T20:50:36+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "איזנקוט קיים פגישת עבודה ראשונה עם שר הביטחון אביגדור ליברמן",
+   "link": "https://www.maariv.co.il/breaking-news/article-1397969",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-12T20:41:09+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "12 מחבלים חוסלו בעזה: צה\"ל מגביר את קצב התקיפות",
+   "link": "https://www.maariv.co.il/news/military/article-1397926",
+   "source": "מעריב",
+   "ts": "2026-12-12T18:06:32+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "השב\"כ ימליץ: להחזיר את האבטחה על ילדיו של נתניהו ליחידת מגן",
+   "link": "https://www.ynet.co.il/news/article/bydhmgog7e",
+   "source": "ynet",
+   "ts": "2026-12-12T17:43:41+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "שני המבחנים של אייזנקוט: הגדה ועזה | דן פרי",
+   "link": "https://www.maariv.co.il/news/opinions/article-1397910",
+   "source": "מעריב",
+   "ts": "2026-12-12T17:25:32+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "מחאת הסנאטורית קטועת הרגליים - וההכרעה שנדחתה: טראמפ לא יוגבל מול איראן",
+   "link": "https://www.ynet.co.il/news/article/hjallcql7l",
+   "source": "ynet",
+   "ts": "2026-12-12T16:20:15+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "8 מחבלים מחמאס חוסלו בעזה, הרוגים ויותר מ-1,600 פצועים בפיצוץ בסרביה | כותרות השבת",
+   "link": "https://www.ynet.co.il/news/article/sk72b0qxxe",
+   "source": "ynet",
+   "ts": "2026-12-12T14:55:39+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "הניצחון על איראן יהיה לנתק את זרועות התמנון",
+   "link": "https://www.ynet.co.il/news/article/rkvtpr9l7e",
+   "source": "ynet",
+   "ts": "2026-12-12T14:26:44+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "לוחם גולני שחשוד בהסתה נגד איזנקוט שוחרר ממעצר לקו בלבנון: \"אין מסוכנות\"",
+   "link": "https://www.ynet.co.il/news/article/syekyhceqe",
+   "source": "ynet",
+   "ts": "2026-12-12T12:41:43+00:00",
+   "cat": "leb"
+  },
   {
    "title": "טראמפ הציע לאיראן סיוע של 300 מיליון דולר - במשמרות המהפכה נעלבו",
    "link": "https://www.maariv.co.il/news/world/article-1397802",
@@ -2730,76 +2800,6 @@
    "source": "וואלה",
    "ts": "2026-11-22T12:25:00+00:00",
    "cat": "gaza"
-  },
-  {
-   "title": "קצין צה\"ל נפגש עם משפחתו בסוריה? רעידת אדמה בעולם הערבי בגלל סרטון אחד",
-   "link": "https://www.maariv.co.il/news/military/article-1391036",
-   "source": "מעריב",
-   "ts": "2026-11-22T12:11:59+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "החושך יורד על איראן, עם קו אדום לפני הסלמה",
-   "link": "https://www.walla.co.il/news/world/383962504",
-   "source": "וואלה",
-   "ts": "2026-11-22T10:57:43+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "המומחה מזהיר: מלחמה עם איראן היא לא התרחיש הגרוע ביותר",
-   "link": "https://www.maariv.co.il/news/military/article-1390990",
-   "source": "מעריב",
-   "ts": "2026-11-22T10:29:51+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הכנרת וסכר דגניה על הכוונת: האיומים החדשים מאיראן",
-   "link": "https://www.maariv.co.il/news/world/article-1390976",
-   "source": "מעריב",
-   "ts": "2026-11-22T10:05:11+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "המשטר באיראן מחפש הכרעה מהירה וינסה לפרוץ את המצור הימי | פרשנות",
-   "link": "https://www.ynet.co.il/news/article/r1nojxg1xg",
-   "source": "ynet",
-   "ts": "2026-11-22T09:55:37+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "המבצע הבא באיראן עלול להתחיל כמלחמה קצרה - ולהסתיים במשבר ארוך | ישראל זיו",
-   "link": "https://www.maariv.co.il/news/opinions/article-1390965",
-   "source": "מעריב",
-   "ts": "2026-11-22T09:44:18+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "תיירת מטורקיה נעצרה בהר הבית בחשד לתמיכה בחמאס וחלוקת כספים למתפללים",
-   "link": "https://www.maariv.co.il/breaking-news/article-1390917",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-22T07:51:45+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "עובדי סיוע נהרגו בעזה? צה\"ל חושף את האמת על החיסולים ברצועה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1390911",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-22T07:38:24+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "ראש שב\"כ זיני: זה סופו של כל בלון",
-   "link": "https://www.ynet.co.il/news/article/yokra14965337",
-   "source": "ynet",
-   "ts": "2026-11-21T22:02:00+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "איראן תקפה בטילים ובכטב\"מים בסיסים אמריקאיים בבחריין; שריפה במתקן אזרחי",
-   "link": "https://www.maariv.co.il/breaking-news/article-1390856",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-21T21:46:48+00:00",
-   "cat": "iran"
   }
  ]
 }
