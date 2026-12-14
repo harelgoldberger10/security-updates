@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-13T13:41:35.288466+00:00",
+ "updated": "2026-12-14T04:37:51.793929+00:00",
  "items": [
+  {
+   "title": "אייל זמיר דפק על השולחן בקריה - ואז מפקדי חיל האוויר וחיל הים \"נכנסו ישר למקפיא\"",
+   "link": "https://www.maariv.co.il/news/military/article-1398351",
+   "source": "מעריב",
+   "ts": "2026-12-14T04:00:40+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "חוד החנית של חיל האוויר - מלבנון עד איראן: עשור להגעת מטוסי ה-\"F-35I אדיר\"",
+   "link": "https://www.ynet.co.il/news/article/syqhtv2lql",
+   "source": "ynet",
+   "ts": "2026-12-14T03:12:22+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "חיזבאללה מרגיש מאוים - ומנסה להציב קווים אדומים לממשלת לבנון",
+   "link": "https://www.ynet.co.il/news/theheadline/article/ppftf0oqt",
+   "source": "ynet",
+   "ts": "2026-12-14T03:00:00+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "מסבב נוסף מול איראן עד רעידת אדמה: השינויים בפיקוד העורף שיצילו חיים",
+   "link": "https://www.ynet.co.il/news/article/yokra14988679",
+   "source": "ynet",
+   "ts": "2026-12-14T00:36:26+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "שר החוץ יאיר לפיד שוחח עם שר החוץ הנורווגי: \"בירך אותי על החלפת השלטון\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1398389",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-13T22:20:54+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "הרחק מאור הזרקורים: הקלפים שאיזנקוט עשוי לשלוף מול איראן",
+   "link": "https://www.maariv.co.il/news/politics/article-1398361",
+   "source": "מעריב",
+   "ts": "2026-12-13T20:23:06+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "איזנקוט היה מעדיף שזיני ילך לבד - אבל יימנע מהדחתו בזמן הקרוב | פרשנות",
+   "link": "https://www.ynet.co.il/news/article/ry3nt11ngme",
+   "source": "ynet",
+   "ts": "2026-12-13T20:11:57+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "הערכה: הכטב\"ם שיורט ביום השבעת הממשלה - שוגר מאיראן",
+   "link": "https://www.ynet.co.il/news/article/h1j8rv2lqx",
+   "source": "ynet",
+   "ts": "2026-12-13T19:20:31+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "מעבר לגבול: לוחמי הימ\"מ פשטו על שני יעדים בסוריה",
+   "link": "https://www.maariv.co.il/news/military/article-1398314",
+   "source": "מעריב",
+   "ts": "2026-12-13T18:16:59+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "הרמטכ\"ל זמיר בפגישה עם שר הביטחון ליברמן: צורך בהרחבת הגיוס לאוכלוסיות נוספות",
+   "link": "https://www.maariv.co.il/breaking-news/article-1398310",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-13T18:06:35+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "שליח טראמפ מקווה לשינוי תחת איזנקוט: \"הזדמנות לפיוס עם טורקיה וסוריה\"",
+   "link": "https://www.ynet.co.il/news/article/rjoflmnx7x",
+   "source": "ynet",
+   "ts": "2026-12-13T16:39:57+00:00",
+   "cat": "syr"
+  },
   {
    "title": "צוותי טקילה פשטו מעבר לגבול: חיילי צה\"ל ואזרחים סורים נעצרו בפרשת הברחות אמל\"ח",
    "link": "https://www.ynet.co.il/news/article/b1n6sciemx",
@@ -2722,83 +2799,6 @@
    "link": "https://www.maariv.co.il/news/politics/article-1391182",
    "source": "מעריב",
    "ts": "2026-11-23T04:00:42+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הקרב הגאה של לבנון",
-   "link": "https://www.ynet.co.il/news/article/yokra14966587",
-   "source": "ynet",
-   "ts": "2026-11-22T22:37:48+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "הביקור של קפטן אלה בבית ספר בדרום לבנון - והסרטון שעורר סערה",
-   "link": "https://www.ynet.co.il/news/article/s1bxcal1qe",
-   "source": "ynet",
-   "ts": "2026-11-22T21:26:03+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "\"אין סימנים שאיראן מוכנה להגיע להסכם\": טראמפ קבע - זה הדדליין לטהרן",
-   "link": "https://www.maariv.co.il/news/world/article-1391173",
-   "source": "מעריב",
-   "ts": "2026-11-22T18:23:36+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "ארה\"ב רוצה לשקם, ישראל רוצה לפרק - והחמאס לא מתכוון להיכנע",
-   "link": "https://www.walla.co.il/news/military/383962560",
-   "source": "וואלה",
-   "ts": "2026-11-22T18:02:58+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "טראמפ ל\"פוקס ניוז\": המועד בו ארה\"ב תחדש את המלחמה מול איראן - אם המשא ומתן ייכשל",
-   "link": "https://www.maariv.co.il/breaking-news/article-1391169",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-22T17:45:12+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "טראמפ: זה התאריך בו אני שוקל לחדש את התקיפות באיראן",
-   "link": "https://www.walla.co.il/news/world/383962592",
-   "source": "וואלה",
-   "ts": "2026-11-22T17:44:15+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "אנרכיה על מלא: \"השב\"כ לא בתמונה, 80% מעיסוק הלוחמים זה פשיעה לאומנית\"",
-   "link": "https://www.ynet.co.il/news/article/rysfcyeymx",
-   "source": "ynet",
-   "ts": "2026-11-22T17:39:06+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "על רקע תרגיל בדרום - הרמטכ\"ל במסר חריף: \"צה\"ל זקוק להגדלת סדרי הכוחות\"",
-   "link": "https://www.maariv.co.il/news/military/article-1391151",
-   "source": "מעריב",
-   "ts": "2026-11-22T17:22:14+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "מפקד חיל הים לשעבר מזהיר: זה הקלף היחיד שנשאר לאיראנים",
-   "link": "https://www.walla.co.il/news/israel/383962588",
-   "source": "וואלה",
-   "ts": "2026-11-22T17:02:02+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הרמטכ\"ל: גם לאחר הצעדים שנקטנו, העומס על המשרתים יימשך",
-   "link": "https://www.ynet.co.il/news/article/syl259e1xl",
-   "source": "ynet",
-   "ts": "2026-11-22T17:00:43+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "\"הענק האמריקני מתקשה\": צ'ייני מרום על העימות בהורמוז | האזינו",
-   "link": "https://www.maariv.co.il/news/military/article-1391133",
-   "source": "מעריב",
-   "ts": "2026-11-22T16:26:57+00:00",
    "cat": "iran"
   }
  ]
