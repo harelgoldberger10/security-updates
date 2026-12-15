@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-14T21:36:11.828860+00:00",
+ "updated": "2026-12-15T15:41:41.248065+00:00",
  "items": [
+  {
+   "title": "מתיחות ראשונה בין שר הביטחון ליברמן לרמטכ\"ל זמיר: מה יעלה בגורל המזכיר הצבאי",
+   "link": "https://www.maariv.co.il/news/military/article-1399048",
+   "source": "מעריב",
+   "ts": "2026-12-15T15:32:06+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "דובר צה\"ל: הרמטכ\"ל מבהיר כי לא המליץ על החלפה או סיום תפקיד של מי מהמזכירים הצבאיים",
+   "link": "https://www.maariv.co.il/breaking-news/article-1399042",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-15T15:09:09+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "זמיר מותח קו אדום לשר הביטחון: המזכיר הצבאי נשאר בתפקיד כרגע",
+   "link": "https://www.ynet.co.il/news/article/hjksl0rgqe",
+   "source": "ynet",
+   "ts": "2026-12-15T15:08:04+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "שלוש שנים לאחר שנורה בשוגג ברצועת עזה: משפחתו של אלון שמריז התכנסה לזכרו",
+   "link": "https://www.maariv.co.il/news/israel/article-1399024",
+   "source": "מעריב",
+   "ts": "2026-12-15T14:27:39+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "\"סירות ההצלה נמסו, רצו לתוך האש\". העדות מהתופת במכלית הענק שאיראן הפציצה",
+   "link": "https://www.ynet.co.il/news/article/hjt11tagxl",
+   "source": "ynet",
+   "ts": "2026-12-15T14:18:44+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "אחרי רה\"מ איזנקוט: גם שר הביטחון ליברמן מדיח את מזכירו הצבאי",
+   "link": "https://www.ynet.co.il/article/hkkbd5clxg",
+   "source": "ynet",
+   "ts": "2026-12-15T10:45:06+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "איראן מהדקת יחסים עם חונטות באפריקה: \"תומכות בנו מול התוקפנות הישראלית\"",
+   "link": "https://www.ynet.co.il/news/article/bjctol0xxx",
+   "source": "ynet",
+   "ts": "2026-12-15T08:07:48+00:00",
+   "cat": "iran"
+  },
   {
    "title": "חיל האוויר תקף אתרי אמל\"ח תת-קרקעיים של חיזבאללה בבקעא",
    "link": "https://www.maariv.co.il/breaking-news/article-1398767",
@@ -2751,55 +2800,6 @@
    "source": "מעריב מבזקים",
    "ts": "2026-11-23T12:12:01+00:00",
    "cat": "intel"
-  },
-  {
-   "title": "דדי ברנע: \"להפיל את המשטר באיראן, גם במחיר מלחמה\"",
-   "link": "https://www.walla.co.il/news/israel/383962726",
-   "source": "וואלה",
-   "ts": "2026-11-23T12:09:25+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "איראן בדרך לחורף קשה: בישראל מזהים איום חדש על המשטר",
-   "link": "https://www.maariv.co.il/news/military/article-1391434",
-   "source": "מעריב",
-   "ts": "2026-11-23T11:53:22+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "ברנע קרא למלחמה באיראן, וחשף: המוסד היה מעורב בסיכול הפיגוע בהופעת טיילור סוויפט",
-   "link": "https://www.ynet.co.il/news/article/bjwuffzkqe",
-   "source": "ynet",
-   "ts": "2026-11-23T11:37:36+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "חשד לריגול איראני: בן 69 מחולון חילק עלונים בתמורה לכסף - ושוחרר ממעצר",
-   "link": "https://www.maariv.co.il/breaking-news/article-1391413",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-23T11:12:31+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "השב\"כ הגרמני מגייס דוברי עברית - אלה תנאי השכר",
-   "link": "https://www.walla.co.il/news/world/383962710",
-   "source": "וואלה",
-   "ts": "2026-11-23T11:07:09+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "שר הביטחון ישראל כ\"ץ על האלימות ביו\"ש: \"צה\"ל לא מסוגל לטפל בכך\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1391396",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-23T10:39:43+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "סרטון הדוברת הישראלית שהסעיר את לבנון: צה\"ל פתח בבדיקה",
-   "link": "https://www.ynet.co.il/news/article/xpyemcbiu",
-   "source": "ynet",
-   "ts": "2026-11-23T10:18:45+00:00",
-   "cat": "leb"
   }
  ]
 }
