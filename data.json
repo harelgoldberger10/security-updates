@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-17T00:26:12.109927+00:00",
+ "updated": "2026-12-17T06:22:34.314171+00:00",
  "items": [
+  {
+   "title": "איראן מנסה לזעזע את שוק הנפט, אבל כלכלתה היא שנחנקת",
+   "link": "https://www.maariv.co.il/news/world/article-1399574",
+   "source": "מעריב",
+   "ts": "2026-12-17T06:05:53+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "שר הביטחון אביגדור ליברמן החליט למנות את איילת שקד למנכ\"לית משרד הביטחון",
+   "link": "https://www.maariv.co.il/breaking-news/article-1399567",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-17T05:55:07+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "הגיעה העת לשנות גישה בחזית האיראנית",
+   "link": "https://www.ynet.co.il/news/article/yokra14992850",
+   "source": "ynet",
+   "ts": "2026-12-17T05:44:18+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "מאיראן ועד רוסיה: מנהיגי העולם סוגרים חשבון עם טראמפ",
+   "link": "https://www.maariv.co.il/news/world/article-1399555",
+   "source": "מעריב",
+   "ts": "2026-12-17T05:13:24+00:00",
+   "cat": "iran"
+  },
   {
    "title": "ועדת חקירה בראשות תא\"ל: המסקנות הראשוניות מתחקיר הרמטכ\"ל על האירוע בסוריה",
    "link": "https://www.maariv.co.il/breaking-news/article-1399466",
@@ -2771,34 +2799,6 @@
    "link": "https://www.maariv.co.il/news/opinions/article-1391691",
    "source": "מעריב",
    "ts": "2026-11-24T08:23:07+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "מסתערבי מג\"ב עצרו שני מחבלי חמאס החשודים בקידום פעילות טרור בשומרון",
-   "link": "https://www.maariv.co.il/breaking-news/article-1391669",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-24T07:36:28+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "הרבה יותר מסגירת פאב: המוסד בן ה-376 משקף את עומק המשבר במדינה",
-   "link": "https://www.maariv.co.il/news/viral/article-1391664",
-   "source": "מעריב",
-   "ts": "2026-11-24T07:20:32+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "סערה בצרפת: העיתונאי הוותיק חושף קשרים בין השמאל לחיזבאללה",
-   "link": "https://www.maariv.co.il/news/world/article-1391610",
-   "source": "מעריב",
-   "ts": "2026-11-24T06:46:37+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "איומי פיצוץ בלב ים: ארה\"ב חושדת שאיראן פרצה לעשרות מכליות",
-   "link": "https://www.walla.co.il/news/world/383962830",
-   "source": "וואלה",
-   "ts": "2026-11-24T06:02:56+00:00",
    "cat": "iran"
   }
  ]
