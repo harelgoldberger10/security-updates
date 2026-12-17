@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-17T06:22:34.314171+00:00",
+ "updated": "2026-12-17T13:35:33.184444+00:00",
  "items": [
+  {
+   "title": "הסכם \"משטרת עזה\", באישור ישראל: מאות פלסטינים יישלחו לאימונים במצרים",
+   "link": "https://www.ynet.co.il/news/article/bj1p5ubbxg",
+   "source": "ynet",
+   "ts": "2026-12-17T13:25:13+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "פרשת הברחות הנשק מסוריה מתרחבת - שמונה נאשמים נוספים",
+   "link": "https://www.maariv.co.il/news/law/article-1399734",
+   "source": "מעריב",
+   "ts": "2026-12-17T11:53:00+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "הבכיר הסורי שמנהל את המו\"מ עם ישראל: \"יש הפרות כל יום - ההשלכות יגיעו לעולם כולו\"",
+   "link": "https://www.ynet.co.il/news/article/rjxxtewz7x",
+   "source": "ynet",
+   "ts": "2026-12-17T10:54:59+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "הלחימה בעזה: צה\"ל חיסל שני מפקדים בזרוע הצבאית של חמאס",
+   "link": "https://www.maariv.co.il/breaking-news/article-1399666",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-17T09:46:07+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "טבילת האש במאר א-לאגו: איזנקוט ייפגש עם טראמפ - כשאיראן ועזה על הפרק",
+   "link": "https://www.ynet.co.il/news/article/b1dhc7ww7x",
+   "source": "ynet",
+   "ts": "2026-12-17T09:30:54+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "אלוף הפיקוד הורה אחרי התקרית החמורה בסוריה: עוצר ירי ארטילרי ומרגמות",
+   "link": "https://www.ynet.co.il/news/article/h1c4j11ww7x",
+   "source": "ynet",
+   "ts": "2026-12-17T06:24:37+00:00",
+   "cat": "syr"
+  },
   {
    "title": "איראן מנסה לזעזע את שוק הנפט, אבל כלכלתה היא שנחנקת",
    "link": "https://www.maariv.co.il/news/world/article-1399574",
@@ -2758,48 +2800,6 @@
    "source": "מעריב מבזקים",
    "ts": "2026-11-24T10:56:07+00:00",
    "cat": "gaza"
-  },
-  {
-   "title": "צה\"ל הודיע שתקף בכיר בחמאס, הפלסטינים: זה המחבל שחוסל",
-   "link": "https://www.ynet.co.il/news/article/hjzui1xk7l",
-   "source": "ynet",
-   "ts": "2026-11-24T10:50:16+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "בחמאס מאשרים: ראש מנגנון הביטחון הפנימי של עזה חוסל בתקיפה",
-   "link": "https://www.walla.co.il/news/military/383962879",
-   "source": "וואלה",
-   "ts": "2026-11-24T10:43:26+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "צה\"ל ושב\"כ: תקפנו לפני זמן קצר ברצועה מחבל בכיר בחמאס",
-   "link": "https://www.maariv.co.il/breaking-news/article-1391750",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-24T10:42:16+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "לא להיכנע, אלא לזרוע כאוס: ראש המל\"ל לשעבר חושף את התוכנית של איראן",
-   "link": "https://www.maariv.co.il/news/military/article-1391748",
-   "source": "מעריב",
-   "ts": "2026-11-24T10:40:29+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "זעם בשדרות על הקיצוץ בתקציב: \"לקצץ את חמאס, לא אותנו\"",
-   "link": "https://sheva7.walla.co.il/item/3877451",
-   "source": "וואלה",
-   "ts": "2026-11-24T09:31:17+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "מחיר האיפוק מול איראן עלול להיות כבד ממחיר ההסלמה | עמית יגור",
-   "link": "https://www.maariv.co.il/news/opinions/article-1391691",
-   "source": "מעריב",
-   "ts": "2026-11-24T08:23:07+00:00",
-   "cat": "iran"
   }
  ]
 }
