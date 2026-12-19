@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-19T01:40:04.276782+00:00",
+ "updated": "2026-12-19T06:58:50.545352+00:00",
  "items": [
+  {
+   "title": "בפיקוד המרכז העלו הלילה את רמת הכוננות ותגברו כוחות בגזרה",
+   "link": "https://www.maariv.co.il/breaking-news/article-1400162",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-19T06:09:10+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "טראמפ ביקש מאיזנקוט להקדים את הביקור – ואז הגיעה השאלה על איראן",
+   "link": "https://www.maariv.co.il/breaking-news/article-1400144",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-19T04:33:52+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "איזנקוט מתכנן מהלך חסר תקדים בשב\"כ - דוד זיני עשוי לשלם את המחיר | פרסום ראשון",
+   "link": "https://www.maariv.co.il/news/politics/article-1400102",
+   "source": "מעריב",
+   "ts": "2026-12-19T04:00:39+00:00",
+   "cat": "intel"
+  },
   {
    "title": "לא איראן ולא טורקיה: יש לישראל איום קיומי חדש: \"אירוע חריג בקנה מידה עולמי\"",
    "link": "https://www.maariv.co.il/breaking-news/article-1400133",
@@ -2778,27 +2799,6 @@
    "link": "https://www.ynet.co.il/news/article/sknzej4jme",
    "source": "ynet",
    "ts": "2026-11-25T04:49:43+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "ארה״ב באזהרה לאזרחיה בארץ: איראן תקפה נכסים אמריקניים במפרץ",
-   "link": "https://www.walla.co.il/news/world/383962975",
-   "source": "וואלה",
-   "ts": "2026-11-25T04:01:39+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "נשק כימי מאיראן? בצמרת צה\"ל סבורים שישראל כ\"ץ \"קצת נסחף\"",
-   "link": "https://www.maariv.co.il/news/military/article-1391945",
-   "source": "מעריב",
-   "ts": "2026-11-25T04:00:42+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "טראמפ: הפלת המשטר באיראן \"כנראה אפשרית\", אבל זו לא המטרה שלי",
-   "link": "https://www.walla.co.il/news/world/383962980",
-   "source": "וואלה",
-   "ts": "2026-11-25T02:20:14+00:00",
    "cat": "iran"
   }
  ]
