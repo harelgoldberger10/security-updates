@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-20T14:48:28.190819+00:00",
+ "updated": "2026-12-20T18:56:10.433762+00:00",
  "items": [
+  {
+   "title": "דממה בישראל אחרי הפיצוץ באיראן, ראש הבסיג': \"חיסול מדענים לא יעצור אותנו\"",
+   "link": "https://www.ynet.co.il/news/article/hy3tu5b11qx",
+   "source": "ynet",
+   "ts": "2026-12-20T18:16:25+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "התנאי של ליברמן לקידום תוכנית טראמפ בעזה",
+   "link": "https://www.ynet.co.il/news/article/rksdm9bwql",
+   "source": "ynet",
+   "ts": "2026-12-20T18:02:39+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "ליברמן מציב שוב דדליין לפירוק חמאס, אבל הפעם יש להם יותר זמן",
+   "link": "https://www.maariv.co.il/news/politics/article-1400701",
+   "source": "מעריב",
+   "ts": "2026-12-20T17:51:10+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "טראמפ צפוי לדרוש מאיזנקוט נסיגה מסוריה - רה\"מ עשוי להסכים בתנאי אחד",
+   "link": "https://www.maariv.co.il/news/politics/article-1400703",
+   "source": "מעריב",
+   "ts": "2026-12-20T16:55:25+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "היחיד שיכול לעצור את הקריסה הוא הרמטכ\"ל",
+   "link": "https://www.ynet.co.il/news/article/by6la00rw7x",
+   "source": "ynet",
+   "ts": "2026-12-20T16:37:24+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "דיווח באיראן: הבכיר שחוסל הבוקר - מהנדס אווירונאוטיקה וחלל בכיר",
+   "link": "https://www.maariv.co.il/breaking-news/article-1400661",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-20T15:18:33+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "שר החוץ הצרפתי ביקר ביד ושם - ותקף את הממשלה הקודמת: \"כל כך הרבה מחלוקות\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1400657",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-20T15:06:27+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "נתניהו יוצא למלחמה: כך נבנה המטה החשאי להפלת איזנקוט",
+   "link": "https://www.walla.co.il/news/politics/383966888",
+   "source": "וואלה",
+   "ts": "2026-12-20T14:36:55+00:00",
+   "cat": "gov"
+  },
   {
    "title": "שר החוץ הצרפתי מתח ביקורת על ישראל, לפיד: \"הרווחתם את הזכות שנקשיב לכם\"",
    "link": "https://www.ynet.co.il/news/article/h1erxphbxx",
@@ -2744,62 +2800,6 @@
    "source": "מעריב",
    "ts": "2026-11-26T08:20:10+00:00",
    "cat": "iran"
-  },
-  {
-   "title": "מפלגת הליכוד הגיש בקשה לצווים נגד ועדת הבחירות, המשטרה, השב\"כ והרשות להגנת הפרטיות",
-   "link": "https://www.maariv.co.il/breaking-news/article-1392408",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-26T08:08:43+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "מגעים בין נציגי איזנקוט לאבו מאזן? \"שיח בנוגע לעתיד עזה\"",
-   "link": "https://www.ynet.co.il/news/article/r1aclds17x",
-   "source": "ynet",
-   "ts": "2026-11-26T07:38:39+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "נתניהו וכ\"ץ אישרו את החיסול בעזה: \"אף מחבל אינו חסין ואף אחד מהנהגת חמאס לא יצליח לחמוק\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1392378",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-26T06:31:43+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "צה\"ל התנקש בבכיר בזרוע המדינית של חמאס",
-   "link": "https://www.walla.co.il/news/military/383963179",
-   "source": "וואלה",
-   "ts": "2026-11-26T05:17:25+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "ישראל קבעה משוואה חדשה בעזה מול חמאס: \"זה משגע אותם\" | אבי אשכנזי",
-   "link": "https://www.maariv.co.il/news/opinions/article-1392313",
-   "source": "מעריב",
-   "ts": "2026-11-26T04:00:42+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "פחות הורמוז, פחות איראן: למה החלופות למצר טובות לישראל | מיכאל הררי",
-   "link": "https://www.maariv.co.il/news/opinions/article-1392285",
-   "source": "מעריב",
-   "ts": "2026-11-26T04:00:42+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "ניסיון חיסול נוסף בעזה, צה\"ל: \"תקפנו מחבל בכיר בחמאס\"",
-   "link": "https://www.ynet.co.il/news/article/hywhsgs1mg",
-   "source": "ynet",
-   "ts": "2026-11-26T02:30:35+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "דיווחים בעזה: 3 הרוגים בתקיפה בשכונת א-תופאח",
-   "link": "https://www.maariv.co.il/breaking-news/article-1392333",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-25T21:40:52+00:00",
-   "cat": "gaza"
   }
  ]
 }
