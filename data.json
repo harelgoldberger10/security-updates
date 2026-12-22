@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-22T04:11:56.378885+00:00",
+ "updated": "2026-12-22T11:37:48.745950+00:00",
  "items": [
+  {
+   "title": "נתניהו ואיזנקוט מציגים גרסאות הפוכות על איראן - עד שמגיעים לתשובה של הרמטכ\"ל",
+   "link": "https://www.maariv.co.il/news/politics/article-1401343",
+   "source": "מעריב",
+   "ts": "2026-12-22T11:34:45+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "צה\"ל ושב\"כ השמידו שני אתרים לייצור אמצעי לחימה ברצועת עזה",
+   "link": "https://www.maariv.co.il/breaking-news/article-1401308",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-22T10:12:02+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "לפיד נפגש עם שר החוץ של נפאל והביע תנחומים על מות חייליה בסוריה",
+   "link": "https://www.maariv.co.il/breaking-news/article-1401287",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-22T09:26:55+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "איזנקוט על האיום האיראני: \"צריך לדבר פחות ולעשות יותר\"",
+   "link": "https://www.maariv.co.il/news/politics/article-1401273",
+   "source": "מעריב",
+   "ts": "2026-12-22T08:48:16+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "איראן מאיימת להגיב לחיסולים, דיווח: המדען שנהרג הוביל את פרויקט הנשק הכימי",
+   "link": "https://www.ynet.co.il/news/article/r1wct5dbqg",
+   "source": "ynet",
+   "ts": "2026-12-22T07:06:10+00:00",
+   "cat": "iran"
+  },
   {
    "title": "איזנקוט: \"נתניהו לא הזכיר הנחיה לתקוף באיראן בפגישת החפיפה\"",
    "link": "https://www.ynet.co.il/news/article/hji0qsvwxl",
@@ -2764,41 +2799,6 @@
    "link": "https://www.maariv.co.il/breaking-news/article-1392892",
    "source": "מעריב מבזקים",
    "ts": "2026-11-27T15:07:06+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "עימות סוער לפני הבחירות שיכריעו את גורל רה\"מ האנטי-ישראלי: \"מה את חייבת לחמאס?\"",
-   "link": "https://www.ynet.co.il/news/article/hjvcm1pyqg",
-   "source": "ynet",
-   "ts": "2026-11-27T15:00:17+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "נמנע פיגוע מיידי: כל הפרטים על פעילות החירום של צה\"ל והשב\"כ",
-   "link": "https://www.maariv.co.il/news/military/article-1392847",
-   "source": "מעריב",
-   "ts": "2026-11-27T12:02:09+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "צה\"ל מאשר תקיפת יעד בכיר בעזה: הפלסטינים מדווחים כי מדובר בבנו של מנהיג חמאס",
-   "link": "https://www.maariv.co.il/news/military/article-1392846",
-   "source": "מעריב",
-   "ts": "2026-11-27T11:45:51+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "דוברת צה״ל בערבית חשפה: חיזבאללה מנצל סירות דיג אזרחיות לאיסוף מודיעין על כוחות צה״ל",
-   "link": "https://www.maariv.co.il/breaking-news/article-1392839",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-27T11:26:47+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "איראן קורסת: \"הקמח ללחם מעורבב בקש לפרות, ומתקלקל מהר\"",
-   "link": "https://www.walla.co.il/news/world/383963389",
-   "source": "וואלה",
-   "ts": "2026-11-27T10:05:00+00:00",
    "cat": "iran"
   }
  ]
