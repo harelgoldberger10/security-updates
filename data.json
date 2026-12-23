@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-23T17:40:13.543944+00:00",
+ "updated": "2026-12-23T22:13:09.713026+00:00",
  "items": [
+  {
+   "title": "עוד ליל עימותים בביירות, חיזבאללה: \"לא שרפנו את עץ חג המולד\"",
+   "link": "https://www.ynet.co.il/news/article/skog33fz7x",
+   "source": "ynet",
+   "ts": "2026-12-23T22:05:50+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "השלכות המצור: איראן מגבשת תקציב בלי הכנסות מייצוא נפט",
+   "link": "https://www.ynet.co.il/news/article/hjadnjt117g",
+   "source": "ynet",
+   "ts": "2026-12-23T20:34:59+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "מתחת לאף של טהרן: התוכנית החדשה שטראמפ ואיזנקוט רוקחים נגד איראן",
+   "link": "https://www.maariv.co.il/news/world/article-1401851",
+   "source": "מעריב",
+   "ts": "2026-12-23T20:30:14+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "הפלת המשטר האיראני OUT, אבל לא רק: כל מה שקרה בפגישת טראמפ-איזנקוט",
+   "link": "https://www.ynet.co.il/news/article/hjy0m9tbxx",
+   "source": "ynet",
+   "ts": "2026-12-23T20:24:01+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "המשטרה נערכת לזירת קרב בקפלן: \"לא יהיה כיסוי פנים בסגנון חמאסי\"",
+   "link": "https://www.maariv.co.il/news/law/article-1401826",
+   "source": "מעריב",
+   "ts": "2026-12-23T18:41:26+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "הגיבוי של טראמפ לאיזנקוט, וההסכמה לגבי עתיד סוריה | אלה ה\"קווים האדומים\" ביחס לאיראן",
+   "link": "https://www.ynet.co.il/news/article/b1fjzfywqg",
+   "source": "ynet",
+   "ts": "2026-12-23T17:39:12+00:00",
+   "cat": "syr"
+  },
   {
    "title": "צ'ייני מרום מזהיר מתרחיש האימים שעלול להתממש במדבר האיראני | האזינו",
    "link": "https://www.maariv.co.il/news/military/article-1401803",
@@ -2758,48 +2800,6 @@
    "source": "מעריב מבזקים",
    "ts": "2026-11-28T18:34:46+00:00",
    "cat": "gaza"
-  },
-  {
-   "title": "דני דנון במתקפה חריפה על האו\"ם: דורש להסיר תערוכה על עזה",
-   "link": "https://www.maariv.co.il/news/politics/article-1393154",
-   "source": "מעריב",
-   "ts": "2026-11-28T18:21:57+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "דיווח: פלסטיני נפצע קשה מאש חיה - במערכת הביטחון מאשימים את ממשלת נתניהו בהסלמה",
-   "link": "https://www.maariv.co.il/news/military/article-1393080",
-   "source": "מעריב",
-   "ts": "2026-11-28T14:58:51+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "ראש ה-CIA לשעבר מעריך: איראן תנסה לשבור את המצור - ותהיה מלחמה כוללת",
-   "link": "https://www.maariv.co.il/breaking-news/article-1393043",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-28T11:42:21+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "ראש ה-CIA לשעבר מעריך: איראן תנסה לשבור את המצור - ותהיה מלחמה כוללת",
-   "link": "https://www.maariv.co.il/news/world/article-1393033",
-   "source": "מעריב",
-   "ts": "2026-11-28T10:21:16+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "שר החוץ של פולין מגן על היחסים עם איראן: \"טוב להבין מדינה שפועלת אחרת\"",
-   "link": "https://www.maariv.co.il/news/world/article-1393029",
-   "source": "מעריב",
-   "ts": "2026-11-28T10:06:14+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "ראש ממשלת קטאר לשעבר על המלחמה באיראן: \"לישראל הייתה מטרה אחרת לגמרי\"",
-   "link": "https://www.maariv.co.il/news/world/article-1393028",
-   "source": "מעריב",
-   "ts": "2026-11-28T09:53:11+00:00",
-   "cat": "iran"
   }
  ]
 }
