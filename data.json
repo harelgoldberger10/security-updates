@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-23T10:52:50.978706+00:00",
+ "updated": "2026-12-23T17:40:13.543944+00:00",
  "items": [
+  {
+   "title": "צ'ייני מרום מזהיר מתרחיש האימים שעלול להתממש במדבר האיראני | האזינו",
+   "link": "https://www.maariv.co.il/news/military/article-1401803",
+   "source": "מעריב",
+   "ts": "2026-12-23T17:26:10+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "ליברמן: \"חקירה פלילית נגד נתניהו בגלל תוכנית התקיפה באיראן\"",
+   "link": "https://www.walla.co.il/news/israel/383967474",
+   "source": "וואלה",
+   "ts": "2026-12-23T17:14:49+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "No Drama Eisenkot: סוף עידן ההתלהמות מול איראן",
+   "link": "https://www.ynet.co.il/news/article/bjpbgoy11xx",
+   "source": "ynet",
+   "ts": "2026-12-23T16:13:35+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "נורמליזציה עם ביירות עוברת דרך אתונה",
+   "link": "https://www.ynet.co.il/news/article/rkjti0vw7g",
+   "source": "ynet",
+   "ts": "2026-12-23T14:17:01+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "בדרך למבצע גדול? האזהרה הדרמטית של הרמטכ\"ל לטייסים",
+   "link": "https://www.walla.co.il/news/military/383967409",
+   "source": "וואלה",
+   "ts": "2026-12-23T13:47:00+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "בחיל האוויר שולחים מסר חד משמעי לאיראן: \"מוקדם ממה שניתן לשער\"",
+   "link": "https://www.maariv.co.il/news/military/article-1401741",
+   "source": "מעריב",
+   "ts": "2026-12-23T13:23:10+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "קרלסון טען שהגסת' דוחף את איזנקוט לתקוף באיראן, הוא השיב: \"פייק זבל\"",
+   "link": "https://www.ynet.co.il/news/article/rjodm4yz7x",
+   "source": "ynet",
+   "ts": "2026-12-23T12:15:02+00:00",
+   "cat": "iran"
+  },
   {
    "title": "חיזבאללה מנסה להתעצם הרחק מהקו הצהוב: צה\"ל תקף בעומק לבנון",
    "link": "https://www.ynet.co.il/news/article/rkmu9zyw7l",
@@ -2751,55 +2800,6 @@
    "source": "מעריב",
    "ts": "2026-11-28T09:53:11+00:00",
    "cat": "iran"
-  },
-  {
-   "title": "התיאום עם ארה\"ב בשיא: צה\"ל נערך למתקפת מנע באיראן",
-   "link": "https://www.walla.co.il/news/military/383963430",
-   "source": "וואלה",
-   "ts": "2026-11-28T09:51:01+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "חיל הים האיראני: \"שורת מבצעים לשבירת הסגר האמריקני בדרך\"",
-   "link": "https://www.walla.co.il/news/world/383963441",
-   "source": "וואלה",
-   "ts": "2026-11-28T09:47:56+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "נשיא איראן הזהיר, הקיצונים התעקשו: החשש במשטר שהוביל לעונש הכבד לזמרת",
-   "link": "https://www.ynet.co.il/news/article/rkli8buyxl",
-   "source": "ynet",
-   "ts": "2026-11-28T09:02:51+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "האזהרה של בכיר המודיעין הטורקי מפני ישראל וארה\"ב: \"אחרי איראן, טורקיה הבאה בתור\"",
-   "link": "https://www.maariv.co.il/news/world/article-1392962",
-   "source": "מעריב",
-   "ts": "2026-11-28T08:46:33+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "בעולם הערבי טוענים: \"ישראל עשויה לפתוח במלחמה ממש בקרוב ולא באיראן\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1393006",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-28T08:00:02+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "ארה\"ב נבהלה מהאיום של איראן – ועכשיו שוקלת להחיות את התוכנית עם ישראל",
-   "link": "https://www.maariv.co.il/news/world/article-1392955",
-   "source": "מעריב",
-   "ts": "2026-11-28T06:53:55+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "האזהרה החריגה מהמערב ללבנון: נתניהו מנסה לסכל את ממשלת איזנקוט - ועשוי לשבור את הכלים",
-   "link": "https://www.maariv.co.il/breaking-news/article-1392977",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-28T05:06:53+00:00",
-   "cat": "leb"
   }
  ]
 }
