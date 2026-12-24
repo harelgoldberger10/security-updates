@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-24T16:41:24.837593+00:00",
+ "updated": "2026-12-24T21:34:35.423686+00:00",
  "items": [
+  {
+   "title": "תקיפה קטלנית בעיראק: חמישה הרוגים, והמתיחות עם איראן גוברת",
+   "link": "https://www.maariv.co.il/news/world/article-1402266",
+   "source": "מעריב",
+   "ts": "2026-12-24T20:22:53+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "אחרי הודעת השב\"כ, ליברמן מצהיר: \"למשמרות המהפכה ולנתניהו אותה מטרה\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1402255",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-24T19:47:46+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "שב\"כ בודק קשר להתססה איראנית: יהודים נקראו להפגין בטייבה, המוני מקומיים התאספו כדי למנוע",
+   "link": "https://www.ynet.co.il/news/article/h1iw00yi11xe",
+   "source": "ynet",
+   "ts": "2026-12-24T19:21:27+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "לא רק ישראל: האיתות של ארה\"ב - שצריך להדאיג את חיזבאללה | עמית יגור",
+   "link": "https://www.maariv.co.il/news/opinions/article-1402217",
+   "source": "מעריב",
+   "ts": "2026-12-24T18:31:02+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "משפט אחד של ראש המוסד הצליח להדליק את איזנקוט: \"אתה לא משתנה\"",
+   "link": "https://www.maariv.co.il/news/politics/article-1402207",
+   "source": "מעריב",
+   "ts": "2026-12-24T17:50:05+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "גדעון סער על הפרידה הקשה: \"כאב לי הלב\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1402204",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-24T17:39:12+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "פיצוץ מסתורי במעוז נאמני אסד: שלושה הרוגים בלב דמשק",
+   "link": "https://www.maariv.co.il/news/world/article-1402188",
+   "source": "מעריב",
+   "ts": "2026-12-24T16:55:25+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "ההסבר של נתניהו לדריכת צה\"ל וקריאתו למפגינים: \"מי שתוקף ערבים לא חלק מאיתנו\"",
+   "link": "https://www.ynet.co.il/news/article/byopu3q117x",
+   "source": "ynet",
+   "ts": "2026-12-24T16:53:01+00:00",
+   "cat": "gov"
+  },
   {
    "title": "גופמן: \"רה\"מ, אנחנו מוכנים ורוצים להילחם\". איזנקוט צחק: \"אתה לא משתנה\"",
    "link": "https://www.ynet.co.il/news/article/skq8gt511me",
@@ -2744,62 +2800,6 @@
    "source": "ynet",
    "ts": "2026-11-29T15:47:06+00:00",
    "cat": "gov"
-  },
-  {
-   "title": "חמאס: \"מנסור עבאס מכר את נשמתו לשטן\"",
-   "link": "https://www.walla.co.il/news/politics/383963649",
-   "source": "וואלה",
-   "ts": "2026-11-29T15:17:15+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "אחרי הלחץ: הקבינט יתכנס לאישור פריסת הכוח הבינ\"ל בעזה - ויציאת אלפים למצרים",
-   "link": "https://www.ynet.co.il/news/article/rys2tffjxx",
-   "source": "ynet",
-   "ts": "2026-11-29T15:04:37+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "מיעד לתקיפות לזירת השקעות: המהפך בשדות תעופה בסוריה",
-   "link": "https://www.ynet.co.il/news/article/sytlwvfyqx",
-   "source": "ynet",
-   "ts": "2026-11-29T14:59:47+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "הדרך לשינוי באיראן עוד ארוכה",
-   "link": "https://www.ynet.co.il/news/article/yokra14972577",
-   "source": "ynet",
-   "ts": "2026-11-29T12:12:04+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הדרכון בוטל: פעיל הרשת לא הפסיק להשמיץ - גדעון סער חיכה לרגע שייצא מישראל",
-   "link": "https://www.maariv.co.il/news/military/article-1393418",
-   "source": "מעריב",
-   "ts": "2026-11-29T12:10:02+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "\"הם בפאניקה\": השפל ההיסטורי החדש באיראן הנצורה",
-   "link": "https://www.ynet.co.il/news/article/bycjkkkk7g",
-   "source": "ynet",
-   "ts": "2026-11-29T12:06:42+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "דיווח: חיזבאללה אימן מורדים בקולומביה בשימוש ברחפני נפץ",
-   "link": "https://www.maariv.co.il/news/world/article-1393400",
-   "source": "מעריב",
-   "ts": "2026-11-29T11:31:41+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "נתניהו, לפני עוד מלחמה עם איראן, הצג את הראיות | דן פרי",
-   "link": "https://www.maariv.co.il/news/opinions/article-1393386",
-   "source": "מעריב",
-   "ts": "2026-11-29T11:01:15+00:00",
-   "cat": "iran"
   }
  ]
 }
