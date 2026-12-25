@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-24T21:34:35.423686+00:00",
+ "updated": "2026-12-25T01:46:36.457661+00:00",
  "items": [
+  {
+   "title": "הפערים בין מזכר ההבנות של עזה להצהרות נתניהו - והכעס בארה\"ב: \"הטעיית הציבור\"",
+   "link": "https://www.ynet.co.il/news/article/yokra15001761",
+   "source": "ynet",
+   "ts": "2026-12-25T01:08:11+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "האם לבנון בדרך למלחמת אזרחים נוספת?",
+   "link": "https://www.ynet.co.il/news/article/yokra14996910",
+   "source": "ynet",
+   "ts": "2026-12-24T22:00:00+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "מופע שנות ה–70: המחאה שהצית חיזבאללה בלבנון מעוררת מחדש את טראומת מלחמת האזרחים",
+   "link": "https://www.ynet.co.il/news/article/yokra15000581",
+   "source": "ynet",
+   "ts": "2026-12-24T22:00:00+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "לחץ, פחד ושוקולד: הטייסים מספרים מה באמת קרה בשמי איראן",
+   "link": "https://www.ynet.co.il/news/article/yokra14997367",
+   "source": "ynet",
+   "ts": "2026-12-24T22:00:00+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "כך הפך מסמך אזהרה שנדחה על ידי גופי המודיעין הבכירים לחלק מפרשה של מבצע ההשפעה הקטארי בלשכת נתניהו",
+   "link": "https://www.ynet.co.il/news/article/yokra15001215",
+   "source": "ynet",
+   "ts": "2026-12-24T22:00:00+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "כשהסרטון הנורא מכל הגיע מחמאס: \"התנהגו לבת שלי באכזריות. בגופי מנעתי מאשתי לראות\"",
+   "link": "https://www.ynet.co.il/news/article/yokra14996198",
+   "source": "ynet",
+   "ts": "2026-12-24T22:00:00+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "אדוני ראש השב\"כ, מצאנו את מה שחיפשת",
+   "link": "https://www.ynet.co.il/news/article/yokra15001208",
+   "source": "ynet",
+   "ts": "2026-12-24T22:00:00+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "דדי ברנע חושף את סיפור ההשפלה של גופמן במוסד: \"לשים את המגף על הרצפה\"",
+   "link": "https://www.maariv.co.il/news/military/article-1402260",
+   "source": "מעריב",
+   "ts": "2026-12-24T20:30:15+00:00",
+   "cat": "intel"
+  },
   {
    "title": "תקיפה קטלנית בעיראק: חמישה הרוגים, והמתיחות עם איראן גוברת",
    "link": "https://www.maariv.co.il/news/world/article-1402266",
@@ -2744,62 +2800,6 @@
    "source": "מעריב מבזקים",
    "ts": "2026-11-29T19:13:37+00:00",
    "cat": "gaza"
-  },
-  {
-   "title": "המפכ\"ל פנה לנתניהו נגד בן גביר: \"תיגרם פגיעה בביטחון הפנים\"",
-   "link": "https://www.maariv.co.il/news/law/article-1393554",
-   "source": "מעריב",
-   "ts": "2026-11-29T17:45:17+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "אזרח ישראלי, בלי דרכון: ההחלטה החריגה של גדעון סער",
-   "link": "https://www.walla.co.il/news/israel/383963662",
-   "source": "וואלה",
-   "ts": "2026-11-29T17:12:41+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "\"העיר האמירתית\" בעזה חוזרת לשולחן - וישראל ניצבת בפני הכרעה",
-   "link": "https://www.maariv.co.il/news/military/article-1393542",
-   "source": "מעריב",
-   "ts": "2026-11-29T17:10:37+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "תנו לכפר עזה לחיות בצל הזיכרון",
-   "link": "https://www.ynet.co.il/news/article/ryvc8ctkml",
-   "source": "ynet",
-   "ts": "2026-11-29T17:02:57+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "בכיר בחמאס משתלח במנסור עבאס: \"פלסטיני שמכר את נשמתו לשטן\"",
-   "link": "https://www.ynet.co.il/news/article/b1tzi6tkxe",
-   "source": "ynet",
-   "ts": "2026-11-29T16:40:51+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "הרמטכ\"ל זמיר: חייל שייקח חלק בפשיעה לאומנית - יועמד לדין",
-   "link": "https://www.maariv.co.il/news/military/article-1393526",
-   "source": "מעריב",
-   "ts": "2026-11-29T16:24:50+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "ההודעה החריפה של הרמטכ\"ל, וההנחיה: \"כל חייל שמעורב בפשיעה לאומנית - יושעה מיידית\"",
-   "link": "https://www.ynet.co.il/news/article/rkc7t6tk7g",
-   "source": "ynet",
-   "ts": "2026-11-29T16:10:24+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "\"תיגרם פגיעה בביטחון המדינה\": המכתב החריג של המפכ\"ל לנתניהו - נגד בן גביר",
-   "link": "https://www.ynet.co.il/news/article/r16away17l",
-   "source": "ynet",
-   "ts": "2026-11-29T15:47:06+00:00",
-   "cat": "gov"
   }
  ]
 }
