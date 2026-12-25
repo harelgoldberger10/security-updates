@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-25T08:13:07.612297+00:00",
+ "updated": "2026-12-25T15:45:14.778874+00:00",
  "items": [
+  {
+   "title": "ליברמן דורש לחקור את נתניהו: \"ניסה לצאת למלחמה באיראן ערב חילופי שלטון\"",
+   "link": "https://www.ynet.co.il/news/article/hyw6qj3z7e",
+   "source": "ynet",
+   "ts": "2026-12-25T14:22:45+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "בישראל מאותתים לסוריה וארצות הברית: נשקול נסיגה מהחרמון - בתנאי אחד",
+   "link": "https://www.maariv.co.il/breaking-news/article-1402406",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-25T13:52:31+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "150 מטרים מתחת לאדמה: התשתית של חיזבאללה שנחשפה בלבנון",
+   "link": "https://www.maariv.co.il/news/military/article-1402384",
+   "source": "מעריב",
+   "ts": "2026-12-25T11:59:38+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "בלב \"שמורת הטבע\" של חיזבאללה, עם 30 טונות חומר נפץ: 5 מנהרות הושמדו בלבנון | תיעוד",
+   "link": "https://www.ynet.co.il/news/article/bks67cj117g",
+   "source": "ynet",
+   "ts": "2026-12-25T11:58:35+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "צה\"ל השמיד אתרים ליצור אמל\"ח של חמאס בדראג' תופאח",
+   "link": "https://www.maariv.co.il/breaking-news/article-1402363",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-25T10:00:01+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "\"זרקו עלינו אורז, והיה כיף\": האלוף נזכר בלבנון - אבל העיניים על סוריה",
+   "link": "https://www.maariv.co.il/news/military/article-1402351",
+   "source": "מעריב",
+   "ts": "2026-12-25T09:17:42+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "חתונה בטלפון לפני ההוצאה להורג: העדויות הקשות מאיראן",
+   "link": "https://www.maariv.co.il/news/world/article-1402348",
+   "source": "מעריב",
+   "ts": "2026-12-25T09:10:00+00:00",
+   "cat": "iran"
+  },
   {
    "title": "איראן ניסתה להצית מהומה בטייבה? הכרזה החשודה, והשיחה במבטא כבד לאימאם: \"רוצה לשרוף את המסגד שלך\"",
    "link": "https://www.ynet.co.il/news/article/hj4000qi11mg",
@@ -2751,55 +2800,6 @@
    "source": "מעריב",
    "ts": "2026-11-30T06:02:15+00:00",
    "cat": "iran"
-  },
-  {
-   "title": "איראן ניסתה למקש את מצר הורמוז - ארה\"ב הגיבה בתקיפה",
-   "link": "https://www.maariv.co.il/news/world/article-1393634",
-   "source": "מעריב",
-   "ts": "2026-11-30T05:18:47+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "ההצבעה הסתיימה, הפצע נותר פתוח: המאבק בניר עוז וכפר עזה",
-   "link": "https://www.maariv.co.il/news/israel/article-1393584",
-   "source": "מעריב",
-   "ts": "2026-11-30T04:00:41+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "ארה\"ב: השמדנו כלי שיט איראני שניסה להטמין מוקשים במצר הורמוז",
-   "link": "https://www.ynet.co.il/news/article/hymtbpqj7g",
-   "source": "ynet",
-   "ts": "2026-11-30T03:08:56+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "גדעון סער מברך את מפלגות הימין בספרד: \"מקווה לשיקום היחסים עם ישראל\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1393622",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-29T22:55:11+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "דיווח מלבנון: ירי ארטילרי ופצצות תאורה של צה\"ל בדרום המדינה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1393621",
-   "source": "מעריב מבזקים",
-   "ts": "2026-11-29T22:48:02+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "גם בפגישה עם איזנקוט: נתניהו ממשיך לדחוף לפעולה צבאית נגד איראן",
-   "link": "https://www.ynet.co.il/news/article/hjv0heqyxx",
-   "source": "ynet",
-   "ts": "2026-11-29T20:41:30+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "למרות החשש: ישראל תאפשר כניסה של גורמים זרים לתוך רצועת עזה",
-   "link": "https://www.maariv.co.il/news/politics/article-1393598",
-   "source": "מעריב",
-   "ts": "2026-11-29T20:14:50+00:00",
-   "cat": "gaza"
   }
  ]
 }
