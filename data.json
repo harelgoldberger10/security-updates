@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-26T18:50:23.202484+00:00",
+ "updated": "2026-12-26T22:30:36.939774+00:00",
  "items": [
+  {
+   "title": "דיווח: טורקיה העבירה את מנהיג חמאס למתקן מבוצר - מחשש שיחוסל",
+   "link": "https://www.ynet.co.il/news/article/hk3bh36z7g",
+   "source": "ynet",
+   "ts": "2026-12-26T21:55:31+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "חיזבאללה בינתיים שותק: זהו הרמטכ\"ל שהיה יעד התקיפה",
+   "link": "https://www.ynet.co.il/news/article/by1v6o611qg",
+   "source": "ynet",
+   "ts": "2026-12-26T21:40:15+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "הופקד על שיקום חיזבאללה: מי הוא הרמטכ\"ל שהותקף?",
+   "link": "https://www.walla.co.il/news/military/383967889",
+   "source": "וואלה",
+   "ts": "2026-12-26T20:56:57+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "זמיר פיקד מהבור של חיל האוויר: צה\"ל תקף בלבנון את רמטכ\"ל חיזבאללה, ההערכה - הוא חוסל",
+   "link": "https://www.ynet.co.il/news/article/skknhq6zql",
+   "source": "ynet",
+   "ts": "2026-12-26T19:39:34+00:00",
+   "cat": "leb"
+  },
   {
    "title": "כאוס בשדה התעופה של ביירות: התיעודים - והאיום החדש של חיזבאללה",
    "link": "https://www.ynet.co.il/news/article/b1mkd00pzqx",
@@ -2772,34 +2800,6 @@
    "source": "ynet",
    "ts": "2026-12-03T22:00:00+00:00",
    "cat": "gaza"
-  },
-  {
-   "title": "איראן הביאה את המלחמה לרחובות אירופה - והעירה את הענק הרדום | עמית יגור",
-   "link": "https://www.maariv.co.il/news/opinions/article-1395192",
-   "source": "מעריב",
-   "ts": "2026-12-03T18:29:49+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "מפקד חיל הים הסורי נהרג - ונחשפה הנוכחות הצבאית בסעודיה",
-   "link": "https://www.maariv.co.il/news/world/article-1395187",
-   "source": "מעריב",
-   "ts": "2026-12-03T17:55:29+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "מתקפה דרמטית של החות'ים: מפקד חיל הים הסורי נהרג בסעודיה",
-   "link": "https://www.ynet.co.il/news/article/ryhr7f1lqe",
-   "source": "ynet",
-   "ts": "2026-12-03T16:36:04+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "בעיתון של חיזבאללה חוששים: לבנון רוצה להוציא את הארגון מחוץ לחוק",
-   "link": "https://www.maariv.co.il/news/world/article-1394876",
-   "source": "מעריב",
-   "ts": "2026-12-03T07:15:38+00:00",
-   "cat": "leb"
   }
  ]
 }
