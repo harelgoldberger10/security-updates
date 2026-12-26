@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-26T07:03:38.273742+00:00",
+ "updated": "2026-12-26T14:08:40.939830+00:00",
  "items": [
+  {
+   "title": "המיליציה הפרו-איראנית מאיימת על ראש הממשלה ועל שגרירות ארה\"ב",
+   "link": "https://www.walla.co.il/news/world/383967826",
+   "source": "וואלה",
+   "ts": "2026-12-26T12:24:05+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "אחרי \"הפוגת החג\" של חיזבאללה: תומכיו התפרעו בביירות, הדרך לנמל התעופה נחסמה",
+   "link": "https://www.ynet.co.il/news/article/r11u5qawmg",
+   "source": "ynet",
+   "ts": "2026-12-26T12:21:54+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "בלוני ענק חדרו ממצרים לישראל - ונתפסו: \"ניסיון הברחה לעזה\" | תיעוד",
+   "link": "https://www.ynet.co.il/news/article/byuqlxtb7e",
+   "source": "ynet",
+   "ts": "2026-12-26T08:16:19+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "הוצאות להורג, עינויים ורשת מרגלים: כך המשטר באיראן מדכא את המחאות | עדויות נדירות",
+   "link": "https://www.ynet.co.il/news/article/s1wagdhwml",
+   "source": "ynet",
+   "ts": "2026-12-26T07:27:12+00:00",
+   "cat": "iran"
+  },
   {
    "title": "ראלב מג'אדלה נגד הגדרת חמאס כארגון טרור: \"יש גם צעירים וצדיקים\"",
    "link": "https://www.maariv.co.il/breaking-news/article-1402499",
@@ -2771,34 +2799,6 @@
    "link": "https://www.ynet.co.il/news/article/rknf00p6yme",
    "source": "ynet",
    "ts": "2026-12-02T18:38:08+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הכוננות בצה\"ל גבוהה, אבל בארה\"ב יותר: מאחורי הקלעים של המתיחות עם איראן",
-   "link": "https://www.ynet.co.il/news/article/sjt3hqay7e",
-   "source": "ynet",
-   "ts": "2026-12-02T16:31:11+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "חלוקת התיקים: נקבעו הח\"כים שישמשו כשר להגנת הסביבה וסגן שר החוץ",
-   "link": "https://www.maariv.co.il/breaking-news/article-1394469",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-02T06:37:53+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "הכטב\"ם האיראני שפגע בבסיס האמריקני: איש לא זיהה אותו",
-   "link": "https://www.maariv.co.il/news/world/article-1394466",
-   "source": "מעריב",
-   "ts": "2026-12-02T06:25:52+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "המצור של טראמפ לא עובד כפי שחשבו: איראן מצאה דרך להרוויח מתחת לאף של ארה\"ב",
-   "link": "https://www.maariv.co.il/news/world/article-1394454",
-   "source": "מעריב",
-   "ts": "2026-12-02T05:46:33+00:00",
    "cat": "iran"
   }
  ]
