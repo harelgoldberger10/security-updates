@@ -1,11 +1,46 @@
 {
- "updated": "2026-12-26T22:30:36.939774+00:00",
+ "updated": "2026-12-27T01:53:58.388270+00:00",
  "items": [
+  {
+   "title": "יריות נשמעו ליד מוצב צה\"ל בדרום סוריה, הצבא הגיב בירי ארטילרי",
+   "link": "https://www.ynet.co.il/news/article/rjqqdp611qg",
+   "source": "ynet",
+   "ts": "2026-12-26T23:14:02+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "דיווח על שמיעת ירי בסמוך למוצב צה\"ל בדרום סוריה - הפרטים בבדיקה",
+   "link": "https://www.maariv.co.il/breaking-news/article-1402721",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-26T22:41:51+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "סוריה תחילה",
+   "link": "https://www.ynet.co.il/news/article/yokra15002731",
+   "source": "ynet",
+   "ts": "2026-12-26T22:32:48+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "\"השב\"כ צריך להיכנס לתמונה\": התושבים בשכונות המסוכנות ביותר מדברים",
+   "link": "https://www.ynet.co.il/news/article/yokra15002287",
+   "source": "ynet",
+   "ts": "2026-12-26T22:00:00+00:00",
+   "cat": "intel"
+  },
   {
    "title": "דיווח: טורקיה העבירה את מנהיג חמאס למתקן מבוצר - מחשש שיחוסל",
    "link": "https://www.ynet.co.il/news/article/hk3bh36z7g",
    "source": "ynet",
    "ts": "2026-12-26T21:55:31+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "צה\"ל ושב\"כ חיסלו את שכיב עויוי, ראש מטה הגדה של ארגון הטרור חמאס | צפו",
+   "link": "https://www.maariv.co.il/breaking-news/article-1402715",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-26T21:47:45+00:00",
    "cat": "gaza"
   },
   {
@@ -16,11 +51,32 @@
    "cat": "idf"
   },
   {
+   "title": "חוסל רמטכ\"ל חיזבאללה: ישראל בכוננות לתגובה אפשרית מאיראן ולבנון",
+   "link": "https://www.maariv.co.il/news/military/article-1402710",
+   "source": "מעריב",
+   "ts": "2026-12-26T21:24:45+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "חרדה באיסטנבול: טורקיה הבריחה את מנהיג חמאס למתקן מבוצר מחשש לחיסול ישראלי",
+   "link": "https://www.maariv.co.il/news/world/article-1402708",
+   "source": "מעריב",
+   "ts": "2026-12-26T21:17:53+00:00",
+   "cat": "gaza"
+  },
+  {
    "title": "הופקד על שיקום חיזבאללה: מי הוא הרמטכ\"ל שהותקף?",
    "link": "https://www.walla.co.il/news/military/383967889",
    "source": "וואלה",
    "ts": "2026-12-26T20:56:57+00:00",
    "cat": "idf"
+  },
+  {
+   "title": "מאחורי התקיפה בלבנון: ההסכמה שקיבל טראמפ מאיזנקוט בפלורידה",
+   "link": "https://www.maariv.co.il/news/politics/article-1402703",
+   "source": "מעריב",
+   "ts": "2026-12-26T20:40:16+00:00",
+   "cat": "leb"
   },
   {
    "title": "זמיר פיקד מהבור של חיל האוויר: צה\"ל תקף בלבנון את רמטכ\"ל חיזבאללה, ההערכה - הוא חוסל",
@@ -30,10 +86,24 @@
    "cat": "leb"
   },
   {
+   "title": "ראשוני: לאחר החיסול בעזה - צה\"ל תקף מחבל בכיר בחיזבאללה \"להסרת איום מיידי\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1402683",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-26T19:28:29+00:00",
+   "cat": "leb"
+  },
+  {
    "title": "כאוס בשדה התעופה של ביירות: התיעודים - והאיום החדש של חיזבאללה",
    "link": "https://www.ynet.co.il/news/article/b1mkd00pzqx",
    "source": "ynet",
    "ts": "2026-12-26T18:13:55+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "תוך זמן קצר: שני חיסולים משמעותיים בלבנון ועזה| צפו",
+   "link": "https://www.maariv.co.il/news/military/article-1402643",
+   "source": "מעריב",
+   "ts": "2026-12-26T17:54:00+00:00",
    "cat": "leb"
   },
   {
@@ -51,6 +121,20 @@
    "cat": "gaza"
   },
   {
+   "title": "\"מלחמת האזרחים כבר גלויה\": האזהרה בארה\"ב על ישראל שאחרי נתניהו",
+   "link": "https://www.maariv.co.il/news/world/article-1402633",
+   "source": "מעריב",
+   "ts": "2026-12-26T17:25:35+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "\"זו עוד עלילת דם\": איזנקוט מכחיש כוונה לסגת מסוריה, הדרוזים יוצאים להפגין",
+   "link": "https://www.maariv.co.il/news/israel/article-1402628",
+   "source": "מעריב",
+   "ts": "2026-12-26T16:48:48+00:00",
+   "cat": "syr"
+  },
+  {
    "title": "הקריאות לדרוזים להפגין, ותגובת איזנקוט וחבר סיעתו: \"עלילת דם, לא התקיים דיון על נסיגה מסוריה\"",
    "link": "https://www.ynet.co.il/news/article/sk5arwaz7e",
    "source": "ynet",
@@ -65,6 +149,13 @@
    "cat": "iran"
   },
   {
+   "title": "טהרן מנסה למחוק את המחאה, אבל הפחד כבר לא עובד כבעבר | עמית יגור",
+   "link": "https://www.maariv.co.il/news/opinions/article-1402601",
+   "source": "מעריב",
+   "ts": "2026-12-26T15:09:45+00:00",
+   "cat": "iran"
+  },
+  {
    "title": "המיליציה הפרו-איראנית מאיימת על ראש הממשלה ועל שגרירות ארה\"ב",
    "link": "https://www.walla.co.il/news/world/383967826",
    "source": "וואלה",
@@ -76,6 +167,20 @@
    "link": "https://www.ynet.co.il/news/article/r11u5qawmg",
    "source": "ynet",
    "ts": "2026-12-26T12:21:54+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "לבנון על סף רתיחה: תומכי חיזבאללה חסמו את שער הכניסה למדינה",
+   "link": "https://www.maariv.co.il/news/world/article-1402569",
+   "source": "מעריב",
+   "ts": "2026-12-26T12:16:00+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "בכירי גדודי חיזבאללה על הכוונת: המהלך החדש של ממשלת עיראק",
+   "link": "https://www.maariv.co.il/news/world/article-1402560",
+   "source": "מעריב",
+   "ts": "2026-12-26T11:46:17+00:00",
    "cat": "leb"
   },
   {
@@ -2695,111 +2800,6 @@
    "source": "מעריב מבזקים",
    "ts": "2026-12-04T17:20:50+00:00",
    "cat": "idf"
-  },
-  {
-   "title": "לאחר התקרית עם צה\"ל: סוריה פתחה ערוצי קשר דחופים עם ארה\"ב",
-   "link": "https://www.maariv.co.il/breaking-news/article-1395399",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-04T15:54:36+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "לקראת פסגת ארה\"ב-איראן באסלאמבאד? ההצעה של ראש ממשלת פקיסטן",
-   "link": "https://www.maariv.co.il/breaking-news/article-1395395",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-04T15:28:38+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "העימות בדרום סוריה: מסוק קרב של חיל האוויר נפגע מירי חמושים - ונחת ברמת הגולן",
-   "link": "https://www.maariv.co.il/breaking-news/article-1395390",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-04T14:56:33+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "ניסיון החדירה בסוריה | בצה\"ל מעריכים: המחבלים נשלחו ע\"י דעאש",
-   "link": "https://www.walla.co.il/news/military/383964564",
-   "source": "וואלה",
-   "ts": "2026-12-04T14:50:00+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "תקרית חריגה בדרום סוריה: קרב מול שישה חמושים - מסוק צה\"ל נפגע",
-   "link": "https://www.maariv.co.il/news/military/article-1395360",
-   "source": "מעריב",
-   "ts": "2026-12-04T12:41:58+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "האירוע בדרום סוריה: צה\"ל מזרים כוחות רבים לאזור, צירים בדרום הגולן נסגרו",
-   "link": "https://www.maariv.co.il/breaking-news/article-1395354",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-04T12:30:40+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "דרמה בגבול סוריה: מחבלים ירו על רחפן, צה\"ל חיסל 4 מהם. מסוק נפגע קלות",
-   "link": "https://www.ynet.co.il/news/article/bjagjmlemx",
-   "source": "ynet",
-   "ts": "2026-12-04T12:03:38+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "440 קילוגרמים של אורניום: הסיבה שטראמפ לא תוקף באיראן",
-   "link": "https://www.maariv.co.il/news/world/article-1395335",
-   "source": "מעריב",
-   "ts": "2026-12-04T11:11:04+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "באיראן לא מתרגשים מדונלד טראמפ - והציבו לארצות הברית 7 תנאים",
-   "link": "https://www.maariv.co.il/news/world/article-1395329",
-   "source": "מעריב",
-   "ts": "2026-12-04T10:39:56+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "חיזבאללה החדש? ארגון הגרילה הפרו-איראני שצומח בדרום סוריה",
-   "link": "https://www.ynet.co.il/news/article/bjnbhf6yxl",
-   "source": "ynet",
-   "ts": "2026-12-04T06:25:30+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "איראן מאיימת מתמיד - וחלון ההזדמנויות מצטמצם",
-   "link": "https://www.walla.co.il/news/israel/383964355",
-   "source": "וואלה",
-   "ts": "2026-12-04T03:51:02+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "\"זעם שוטף את לבנון\": ליל פרעות נוסף של תומכי חיזבאללה - וסרטון שמעורר סערה",
-   "link": "https://www.ynet.co.il/news/article/sjzb115yeql",
-   "source": "ynet",
-   "ts": "2026-12-04T02:25:02+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "המרצה שהוריד את הכיפה, היהודי מטהרן: הצעירים שנאבקים באנטישמיות",
-   "link": "https://www.ynet.co.il/news/article/rj7kmfylxl",
-   "source": "ynet",
-   "ts": "2026-12-03T23:29:47+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "בפנים גלויות, עם פצעי עינויים: \"אני איראני, אוהב את ישראל ותומך בהפלת המשטר\"",
-   "link": "https://www.ynet.co.il/news/article/skozp00a1xl",
-   "source": "ynet",
-   "ts": "2026-12-03T22:01:00+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "לידיעת הממשלה החדשה: עזה לא מחכה",
-   "link": "https://www.ynet.co.il/news/article/yokra14978426",
-   "source": "ynet",
-   "ts": "2026-12-03T22:00:00+00:00",
-   "cat": "gaza"
   }
  ]
 }
