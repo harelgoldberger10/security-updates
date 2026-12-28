@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-27T23:26:17.200772+00:00",
+ "updated": "2026-12-28T03:06:08.878166+00:00",
  "items": [
+  {
+   "title": "ברויטרס ובלבנון טוענים: צה\"ל תקף בדאחייה; גורמים בישראל מכחישים | צפו",
+   "link": "https://www.maariv.co.il/breaking-news/article-1403083",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-28T00:13:06+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "דיווח: תיעודים ברשתות הערביות על התקיפות בלבנון | צפו",
+   "link": "https://www.maariv.co.il/breaking-news/article-1403082",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-27T23:59:23+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "אש בביירות: תקיפה ישראלית או מכוניות תופת?",
+   "link": "https://www.walla.co.il/news/military/383968105",
+   "source": "וואלה",
+   "ts": "2026-12-27T23:44:52+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "דיווח ראשוני בלבנון: 3 תקיפות ישראליות בדאחייה שבביירות",
+   "link": "https://www.maariv.co.il/breaking-news/article-1403079",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-27T23:41:17+00:00",
+   "cat": "leb"
+  },
   {
    "title": "נשיא לבנון ציטט מרכז מחקר ישראלי - ועורר זעם | צפו",
    "link": "https://www.ynet.co.il/news/article/sycl4e1mmg",
@@ -2771,34 +2799,6 @@
    "link": "https://www.maariv.co.il/news/military/article-1395780",
    "source": "מעריב",
    "ts": "2026-12-06T09:30:49+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "עוד יורש חוסל, אך חמאס לא מתמוטט במהרה",
-   "link": "https://www.ynet.co.il/news/article/rkxaroggqx",
-   "source": "ynet",
-   "ts": "2026-12-06T09:22:48+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "צה\"ל מאשר: ראש הזרוע הצבאית של חמאס חוסל",
-   "link": "https://www.maariv.co.il/breaking-news/article-1395740",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-06T07:50:11+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "המטוס האמריקאי נפל ליד איראן - והחשד מביך במיוחד",
-   "link": "https://www.maariv.co.il/news/world/article-1395735",
-   "source": "מעריב",
-   "ts": "2026-12-06T07:42:22+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "מחמאס ועד סוריה ולבנון: הפרשנים מנתחים את האתגרים של צה\"ל",
-   "link": "https://www.maariv.co.il/news/military/article-1395731",
-   "source": "מעריב",
-   "ts": "2026-12-06T07:28:51+00:00",
    "cat": "leb"
   }
  ]
