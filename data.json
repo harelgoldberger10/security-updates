@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-28T11:19:55.364515+00:00",
+ "updated": "2026-12-28T21:37:06.882768+00:00",
  "items": [
+  {
+   "title": "ארה\"ב דוחפת לפסגה ישראלית-סורית כבר בינואר; בדמשק מצננים את ההתלהבות",
+   "link": "https://www.maariv.co.il/news/politics/article-1403430",
+   "source": "מעריב",
+   "ts": "2026-12-28T21:15:43+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "לא מפעל כלל: חיזבאללה חושד שסוכן מוסד הצית מחסן נשק בדאחייה",
+   "link": "https://www.walla.co.il/news/world/383968308",
+   "source": "וואלה",
+   "ts": "2026-12-28T20:48:39+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "אחרי ההכרזות החגיגיות: ה\"מוקש\" בדרך ליחסים עם סוריה, והאפשרויות הריאליות שעל הפרק",
+   "link": "https://www.ynet.co.il/news/article/rkiriakz7e",
+   "source": "ynet",
+   "ts": "2026-12-28T20:31:27+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "הרמטכ\"ל שנתניהו רצה לנבחרת החלומות בליכוד עשוי לחרוץ את דינו",
+   "link": "https://www.maariv.co.il/news/politics/article-1403406",
+   "source": "מעריב",
+   "ts": "2026-12-28T19:32:54+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "טרור, פשיעה לאומנית וכלי אחד ביד: מה מחכה לבר כליפא בפיקוד המרכז",
+   "link": "https://www.ynet.co.il/news/article/hkbpitjg7e",
+   "source": "ynet",
+   "ts": "2026-12-28T17:45:38+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "הרמטכ\"ל משיק מהפכה בצה\"ל - ומזהיר מהצד השני שלה: \"הזדמנות גם לאויב\"",
+   "link": "https://www.maariv.co.il/news/military/article-1403348",
+   "source": "מעריב",
+   "ts": "2026-12-28T16:41:55+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "לקראת ביקור שר החוץ בארה\"ב: לפיד נפגש עם השגריר האמריקאי האקבי",
+   "link": "https://www.maariv.co.il/breaking-news/article-1403352",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-28T16:30:34+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "האובססיה של החות'ים לישראל - וה\"ריאיון\" עם נתניהו: \"רודף אחר אשליה\"",
+   "link": "https://www.ynet.co.il/news/article/r1opejkfme",
+   "source": "ynet",
+   "ts": "2026-12-28T11:33:34+00:00",
+   "cat": "gov"
+  },
   {
    "title": "הדאחייה על קוצים: חיזבאללה עדיין שותק אחרי חיסול הרמטכ\"ל - אך ריח התבערה באוויר",
    "link": "https://www.ynet.co.il/news/article/bk01hj1gme",
@@ -2743,62 +2799,6 @@
    "link": "https://www.maariv.co.il/breaking-news/article-1396133",
    "source": "מעריב מבזקים",
    "ts": "2026-12-07T08:17:12+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "פירוז עזה: מדוע לא להתחיל בדיר אל-בלח? | גרשון בסקין",
-   "link": "https://www.maariv.co.il/news/opinions/article-1396129",
-   "source": "מעריב",
-   "ts": "2026-12-07T08:10:37+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "טראמפ לוחץ מבחוץ, האיראנים קורסים מבפנים: בטהרן כבר נערכים ליום פקודה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1396127",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-07T08:08:29+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "גז מדמיע, זיקוקים וטנקים ברחוב: חיזבאללה חסמו את נמל התעופה",
-   "link": "https://www.walla.co.il/news/world/383964881",
-   "source": "וואלה",
-   "ts": "2026-12-07T07:48:45+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "\"החלפה היא הרע במיעוטו\": העיתון של חיזבאללה מחריף צעדים נגד ממשלת לבנון",
-   "link": "https://www.maariv.co.il/news/world/article-1396096",
-   "source": "מעריב",
-   "ts": "2026-12-07T07:18:39+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "התפקיד שאף אחד לא רוצה: התופעה שמפוררת את צמרת חמאס מבפנים",
-   "link": "https://www.maariv.co.il/breaking-news/article-1396094",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-07T07:11:36+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "\"נבנה את המורשת מחדש\": הקצין שנפצע קשה בלבנון חוזר - ומקים גדוד בגולני",
-   "link": "https://www.ynet.co.il/news/article/sjs4zumgqe",
-   "source": "ynet",
-   "ts": "2026-12-07T04:27:52+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "התרסקות מטוס ה-F-16 האמריקאי במצר הורמוז: עכשיו נחשף מה גרם להפלתו",
-   "link": "https://www.maariv.co.il/breaking-news/article-1396042",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-06T23:31:33+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "לאחר נפילת המטוס האמריקאי טראמפ מצהיר: \"השמדנו מערכת נ\"מ שהקימה איראן\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1396041",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-06T23:08:06+00:00",
    "cat": "iran"
   }
  ]
