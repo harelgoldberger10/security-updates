@@ -1,6 +1,118 @@
 {
- "updated": "2026-12-29T12:13:26.803328+00:00",
+ "updated": "2026-12-29T20:00:15.750573+00:00",
  "items": [
+  {
+   "title": "טראמפ דוחף להסכם עם סוריה, אבל לאיזנקוט יש בעיה גדולה",
+   "link": "https://www.maariv.co.il/news/world/article-1403753",
+   "source": "מעריב",
+   "ts": "2026-12-29T19:46:51+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "טראמפ כבר גיבש מתווה לאיראן: המהלך של איזנקוט",
+   "link": "https://www.maariv.co.il/news/world/article-1403735",
+   "source": "מעריב",
+   "ts": "2026-12-29T19:01:57+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "\"תשתקי, עלווית מטונפת!\": הנשים שנחטפות ונאנסות בסוריה שאחרי אסד",
+   "link": "https://www.ynet.co.il/news/article/b1msdpbgxl",
+   "source": "ynet",
+   "ts": "2026-12-29T18:41:05+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "ההכנות הלקויות, התוכנית הישראלית שלא מומשה | מאחורי הכישלון הצבאי באיראן",
+   "link": "https://www.ynet.co.il/news/article/hk2004sbmqg",
+   "source": "ynet",
+   "ts": "2026-12-29T18:26:05+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "איזנקוט במטה שב\"כ: \"יש לי אמון בזיני, ניסיונות להכניס את הארגון לוויכוח הפנימי לא רצויים\"",
+   "link": "https://www.ynet.co.il/news/article/skpvipzmqx",
+   "source": "ynet",
+   "ts": "2026-12-29T17:22:06+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "מול ראש השב\"כ: המסר המפתיע של גדי איזנקוט",
+   "link": "https://www.walla.co.il/news/politics/383968500",
+   "source": "וואלה",
+   "ts": "2026-12-29T17:20:21+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "האדמה רועדת מתחת לרגלי חיזבאללה: בלבנון המומים - ישראל לא הכחישה את זה",
+   "link": "https://www.maariv.co.il/news/world/article-1403713",
+   "source": "מעריב",
+   "ts": "2026-12-29T17:14:30+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "איזנקוט מגבה את זיני: \"יש לי אמון בראש השב\"כ\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1403712",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-29T17:13:55+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "\"זה כישלון ישראלי\": פרופ' זיסר על התאוששות חיזבאללה",
+   "link": "https://www.maariv.co.il/news/military/article-1403707",
+   "source": "מעריב",
+   "ts": "2026-12-29T17:02:55+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "מסיבת סיום: כך מצא את מותו רמטכ\"ל חיזבאללה",
+   "link": "https://www.walla.co.il/news/world/383968491",
+   "source": "וואלה",
+   "ts": "2026-12-29T16:52:08+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "דיווחים: תקלה במפעל רחפנים גרמה לפיצוץ המסתורי בדאחייה, חיזבאללה חושד במוסד",
+   "link": "https://www.ynet.co.il/news/article/hjs11hu11g7g",
+   "source": "ynet",
+   "ts": "2026-12-29T16:43:45+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "ראש המל\"ל ייפגש עם ואנס. דיווח: \"טראמפ עדיין שוקל לחדש את הלחימה עם איראן\"",
+   "link": "https://www.ynet.co.il/news/article/b1urclwmxg",
+   "source": "ynet",
+   "ts": "2026-12-29T16:17:56+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "צה\"ל: חמישה מחבלי חמאס בעזה, בהם מחבל שפשט לקיבוץ ניר יצחק ב-7.10, חוסלו בשבועות האחרונים",
+   "link": "https://www.maariv.co.il/breaking-news/article-1403688",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-29T15:57:17+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "בצל המתיחות עם איראן: מצב חירום במערכת הביטחון - הכל נעצר",
+   "link": "https://www.maariv.co.il/news/military/article-1403686",
+   "source": "מעריב",
+   "ts": "2026-12-29T15:45:59+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "נתניהו מוביל את ישראל אל סף מלחמת אזרחים – וזאת בדיוק התוכנית | דן פרי",
+   "link": "https://www.maariv.co.il/news/opinions/article-1403681",
+   "source": "מעריב",
+   "ts": "2026-12-29T15:31:29+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "סוגיית הנסיגה מאזור החיץ בסוריה תעלה לדיון בוועדת החוץ והביטחון",
+   "link": "https://www.maariv.co.il/breaking-news/article-1403669",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-29T14:57:24+00:00",
+   "cat": "syr"
+  },
   {
    "title": "אסד ברח, הנשים משלמות את המחיר: הזוועות בסוריה החדשה",
    "link": "https://www.walla.co.il/news/world/383968359",
@@ -2688,118 +2800,6 @@
    "source": "ynet",
    "ts": "2026-12-09T16:12:24+00:00",
    "cat": "intel"
-  },
-  {
-   "title": "היועמ\"שית רומזת לראש השב\"כ: \"השירות יפעל באורח ממלכתי, ולא יקדם אינטרסים פוליטיים\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397046",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-09T16:05:56+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "תושב הנגב נעצר בחשד להברחות סמים וסחורות לרצועת עזה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397037",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-09T15:40:03+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "מסתערבי מג\"ב עצרו מבוקש המשתייך לחמאס בנפת חברון",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397036",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-09T15:36:02+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "סחיטה, איומים ופשיטות: כך חמאס חוזר לשלוט בעזה",
-   "link": "https://www.maariv.co.il/news/world/article-1397029",
-   "source": "מעריב",
-   "ts": "2026-12-09T15:14:58+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "איראן בהשבתה ארצית: המשבר שהולך ומחריף - ומאלץ את המשטר לעצור הכול",
-   "link": "https://www.maariv.co.il/news/world/article-1396997",
-   "source": "מעריב",
-   "ts": "2026-12-09T13:58:43+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "\"יש לנו עסק עם פסיכופתים\": התרחיש שמטריד את צה\"ל לקראת עימות נוסף עם איראן | אבי אשכנזי",
-   "link": "https://www.maariv.co.il/news/opinions/article-1396766",
-   "source": "מעריב",
-   "ts": "2026-12-09T04:00:44+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "מה באמת קורה באיראן והאם טראמפ יסכים לתקיפה | עם רון בן ישי",
-   "link": "https://www.ynet.co.il/news/theheadline/article/hf1m7i4ai",
-   "source": "ynet",
-   "ts": "2026-12-09T03:00:00+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "בטהרן מנסים ללמוד איך לקרוא את איזנקוט",
-   "link": "https://www.ynet.co.il/news/article/sjumi6rg7l",
-   "source": "ynet",
-   "ts": "2026-12-09T02:25:00+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "תקרית חמורה בקו הצהוב בעזה: מ\"פ בגבעתי דרך את נשקו בעימות עם חייליו",
-   "link": "https://www.ynet.co.il/news/article/byxqgyugxx",
-   "source": "ynet",
-   "ts": "2026-12-08T20:13:59+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "\"יותר מ-4,500 ק\"מ\": הבכיר האיראני בהצהרה שמציבה את אירופה על הכוונת",
-   "link": "https://www.maariv.co.il/news/world/article-1396703",
-   "source": "מעריב",
-   "ts": "2026-12-08T17:28:04+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הנאשם בהחזקת גופתו של אורון שאול יותר מעשור בעזה: \"החוקרים חשמלו אותי\"",
-   "link": "https://www.ynet.co.il/news/article/rjtnryrlme",
-   "source": "ynet",
-   "ts": "2026-12-08T15:36:25+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "מאחז \"חלוצי עזה\" הוקם בשדרות, ראש העיר נמנע מפינוי: \"יעד ביניים לרצועה\"",
-   "link": "https://www.ynet.co.il/news/article/byhri00reml",
-   "source": "ynet",
-   "ts": "2026-12-08T13:56:50+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "בלבנון מתמקדים במחאות, בסוריה הנוצרים חוששים - ובירדן ביטלו | חג המולד במזה\"ת",
-   "link": "https://www.ynet.co.il/news/article/hysqplrxxl",
-   "source": "ynet",
-   "ts": "2026-12-08T12:36:05+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "לאחר שהכריז \"עלה בידי\": השב\"כ יציע לגדי איזנקוט לעזוב את ביתו | בלעדי",
-   "link": "https://www.maariv.co.il/news/military/article-1396408",
-   "source": "מעריב",
-   "ts": "2026-12-08T04:00:40+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "חיזבאללה ביקש מאיראן דבר אחד - ובישראל כבר נערכים לאפשרות שיסורב| אבי אשכנזי",
-   "link": "https://www.maariv.co.il/news/military/article-1396395",
-   "source": "מעריב",
-   "ts": "2026-12-08T04:00:40+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "בצבא ארה\"ב נערכו ל\"מבצע משמעותי\" באיראן - ונבלמו: \"אין אסטרטגיה\"",
-   "link": "https://www.ynet.co.il/news/article/rykqx24gxl",
-   "source": "ynet",
-   "ts": "2026-12-08T01:10:06+00:00",
-   "cat": "iran"
   }
  ]
 }
