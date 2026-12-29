@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-29T03:58:55.827609+00:00",
+ "updated": "2026-12-29T12:13:26.803328+00:00",
  "items": [
+  {
+   "title": "אסד ברח, הנשים משלמות את המחיר: הזוועות בסוריה החדשה",
+   "link": "https://www.walla.co.il/news/world/383968359",
+   "source": "וואלה",
+   "ts": "2026-12-29T11:31:00+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "\"מסר ברור ומרתיע\": עונש כבד לצעיר שהורשע בריגול לאיראן",
+   "link": "https://www.ynet.co.il/news/article/skq1100fwm7g",
+   "source": "ynet",
+   "ts": "2026-12-29T11:25:45+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "אזרח ישראלי הורשע בריגול עבור איראן: זה העונש שהוא יקבל",
+   "link": "https://www.maariv.co.il/news/law/article-1403567",
+   "source": "מעריב",
+   "ts": "2026-12-29T11:08:02+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "לא איראן ולא ונצואלה: הסיבה שטראמפ החליט לתקוף בקובה",
+   "link": "https://www.maariv.co.il/news/world/article-1403524",
+   "source": "מעריב",
+   "ts": "2026-12-29T09:23:46+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "טראמפ משנה כיוון מול חיזבאללה: ההזדמנות החדשה של ישראל",
+   "link": "https://www.maariv.co.il/news/military/article-1403509",
+   "source": "מעריב",
+   "ts": "2026-12-29T08:50:56+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "לאחר התקיפה של חיל האוויר בסוריה - נחשף מה ישראל פספסה",
+   "link": "https://www.maariv.co.il/news/world/article-1403501",
+   "source": "מעריב",
+   "ts": "2026-12-29T08:27:15+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "\"חיזבאללה גייס את מומחי הנשק הכימי של אסד - והקים כוח צללים מתחת לרדאר\"",
+   "link": "https://www.ynet.co.il/news/article/bkpbv0gfxx",
+   "source": "ynet",
+   "ts": "2026-12-29T07:06:38+00:00",
+   "cat": "leb"
+  },
   {
    "title": "צבא ארה\"ב השמיד כלי שיט איראני בלתי מאויש במצר הורמוז",
    "link": "https://www.maariv.co.il/breaking-news/article-1403441",
@@ -2751,55 +2800,6 @@
    "source": "ynet",
    "ts": "2026-12-08T01:10:06+00:00",
    "cat": "iran"
-  },
-  {
-   "title": "שר האוצר האמריקאי: \"איראן תאבד את כל הכנסותיה מנפט עד סוף השנה\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1396438",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-07T22:44:28+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "מהפכה עם כוכבית: מה קורה בסוריה - שנתיים אחרי נפילת משטר אסד?",
-   "link": "https://www.ynet.co.il/news/article/yokra14981296",
-   "source": "ynet",
-   "ts": "2026-12-07T22:00:00+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "דריסה של ליבת מערכת ההפעלה: הסיבה האמיתית לרצף הסיכולים הממוקדים בעזה",
-   "link": "https://www.maariv.co.il/news/opinions/article-1396392",
-   "source": "מעריב",
-   "ts": "2026-12-07T20:15:21+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "שיחת זום צבאית בין ישראל ללבנון: מה וושינגטון רוצה לראות?",
-   "link": "https://www.walla.co.il/news/israel/383965003",
-   "source": "וואלה",
-   "ts": "2026-12-07T19:53:20+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "התמונות המדהימות מהחרמון - והקור שרק מתגבר: התחזית המלאה, וכל נתוני הגשם",
-   "link": "https://www.ynet.co.il/news/article/rjp3tdvxxx",
-   "source": "ynet",
-   "ts": "2026-12-07T19:37:53+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "בכירים לוואלה: איזנקוט אמר לטראמפ שהאיום הכימי מאיראן מתהווה",
-   "link": "https://www.walla.co.il/news/world/383964991",
-   "source": "וואלה",
-   "ts": "2026-12-07T18:24:08+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "טענות כ\"ץ וסמוטריץ', ודברי הרמטכ\"ל: מערכה באיראן? כמה שיותר מהר, עם ארה\"ב",
-   "link": "https://www.ynet.co.il/news/article/sk9aupnxql",
-   "source": "ynet",
-   "ts": "2026-12-07T17:59:22+00:00",
-   "cat": "idf"
   }
  ]
 }
