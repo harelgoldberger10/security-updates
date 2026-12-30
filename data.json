@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-29T20:00:15.750573+00:00",
+ "updated": "2026-12-30T01:16:50.466278+00:00",
  "items": [
+  {
+   "title": "שני הרוגים בהתהפכות רכב בעוטף עזה",
+   "link": "https://www.ynet.co.il/news/article/h1unpa11gmx",
+   "source": "ynet",
+   "ts": "2026-12-30T01:07:56+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "ישראל הזהירה את טראמפ: איראן העבירה כטב״מים לקובה",
+   "link": "https://www.walla.co.il/news/world/383968520",
+   "source": "וואלה",
+   "ts": "2026-12-29T23:21:44+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "משרידי משטר אסד, דרך הזיקה לאיראן: התעצמות חיזבאללה ואיום הנשק הכימי",
+   "link": "https://www.ynet.co.il/news/article/hjjggvbfxe",
+   "source": "ynet",
+   "ts": "2026-12-29T22:40:46+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "מבחן הבית של איזנקוט – והעמדה של השב\"כ בעניין נתניהו",
+   "link": "https://www.maariv.co.il/breaking-news/article-1403781",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-29T22:20:56+00:00",
+   "cat": "intel"
+  },
+  {
+   "title": "צה\"ל חיסל חמישה מחבלי חמאס, בהם מחבל שהשתתף בטבח שבעה באוקטובר | תיעוד",
+   "link": "https://www.maariv.co.il/news/military/article-1403777",
+   "source": "מעריב",
+   "ts": "2026-12-29T21:42:04+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "צה\"ל: חיסלנו מחבל שחצה את הקו הצהוב והתקרב לכוחות",
+   "link": "https://www.maariv.co.il/breaking-news/article-1403769",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-29T21:01:00+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "עוד תקיפה באיראן תהיה הצלחה מבצעית שתוביל שוב לכישלון",
+   "link": "https://www.ynet.co.il/news/article/sjqgtcwgqx",
+   "source": "ynet",
+   "ts": "2026-12-29T20:56:49+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "שינוי מדיניות נתניהו בעזה: המבחן של איזנקוט מול הדמוקרטים",
+   "link": "https://www.walla.co.il/news/world/383968480",
+   "source": "וואלה",
+   "ts": "2026-12-29T20:10:26+00:00",
+   "cat": "gaza"
+  },
   {
    "title": "טראמפ דוחף להסכם עם סוריה, אבל לאיזנקוט יש בעיה גדולה",
    "link": "https://www.maariv.co.il/news/world/article-1403753",
@@ -2744,62 +2800,6 @@
    "source": "מעריב מבזקים",
    "ts": "2026-12-10T05:56:10+00:00",
    "cat": "syr"
-  },
-  {
-   "title": "ישראל צפתה נפילת משטר, מפקד סנטקום הזהיר מ\"איראן קיצונית יותר\": המייל הסודי נחשף",
-   "link": "https://www.ynet.co.il/news/article/bjs0opdlme",
-   "source": "ynet",
-   "ts": "2026-12-10T02:16:37+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "13 ימים לפני המלחמה באיראן: טראמפ הוזהר לגבי התרחיש שהציגה ישראל | דיווח",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397148",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-09T23:51:15+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הבטחות מתנגשות - ואיראן: 10 נקודות שמסתתרות בהסכמים הקואליציוניים",
-   "link": "https://www.ynet.co.il/news/article/b12lpgvexx",
-   "source": "ynet",
-   "ts": "2026-12-09T19:38:08+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הרמטכ\"ל בתחקיר סיכול ששת המחבלים בגבול סוריה: \"יש לקחים שעלינו להפיק ולהטמיע\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397070",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-09T17:54:07+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "צה\"ל התיר לפרסם: כוחות סיירת חרוב פשטו על ביתו של מפקד בכיר בחיזבאללה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397069",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-09T17:44:36+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "גלי בהרב מיארה ברמז לזיני: \"גם מי שבשלטון כפוף לחוק\"",
-   "link": "https://www.maariv.co.il/news/law/article-1397054",
-   "source": "מעריב",
-   "ts": "2026-12-09T17:28:21+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "שני מפקדי חמאס חוסלו בעזה, בהם אחראי פיתוח הכטב\"מים בצפון הרצועה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397060",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-09T17:03:24+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "היועמ\"שית נגד זיני: \"נעשה ניסיון להפוך את השירות הציבורי לנאמן לשלטון\"",
-   "link": "https://www.ynet.co.il/news/article/bkkk3gdl7l",
-   "source": "ynet",
-   "ts": "2026-12-09T16:12:24+00:00",
-   "cat": "intel"
   }
  ]
 }
