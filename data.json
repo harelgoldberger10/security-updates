@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-30T16:03:21.231891+00:00",
+ "updated": "2026-12-30T22:03:05.284833+00:00",
  "items": [
+  {
+   "title": "פיר טרור בסמוך למסגד: צה\"ל תקף והשמיד תשתית טרור תת-קרקעית בדרום לבנון",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404141",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-30T21:57:38+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "דריכות בישראל: טראמפ שוקל תקיפות נרחבות באיראן",
+   "link": "https://www.maariv.co.il/news/world/article-1404134",
+   "source": "מעריב",
+   "ts": "2026-12-30T21:21:55+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "ביקורת על מפקד פיקוד העורף בנוגע להיערכות לאיום הכימי מאיראן",
+   "link": "https://www.walla.co.il/news/military/383968716",
+   "source": "וואלה",
+   "ts": "2026-12-30T20:33:33+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "טראמפ מכנס הלילה את הקבינט לדיון בנושא איראן",
+   "link": "https://www.walla.co.il/news/world/383968718",
+   "source": "וואלה",
+   "ts": "2026-12-30T20:25:41+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "טראמפ יקיים היום דיון קבינט בנושא איראן | דיווח",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404114",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-30T20:22:19+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "כוננות גבוהה בישראל: טראמפ מכנס דיון על איראן ושוקל לתקוף בימים הקרובים",
+   "link": "https://www.ynet.co.il/news/article/hkze36zgql",
+   "source": "ynet",
+   "ts": "2026-12-30T20:19:13+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "בפעם השנייה השבוע: ירי בוצע לעבור כוחות צה\"ל במרחב האבטחה בדרום סוריה, אין נפגעים",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404104",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-30T19:50:38+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "דיווח על הרוג סורי בחילופי אש בין צה\"ל לחמושים בדרום סוריה: \"ירו עלינו\"",
+   "link": "https://www.ynet.co.il/news/article/hkgnpcgz7e",
+   "source": "ynet",
+   "ts": "2026-12-30T19:40:03+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "סרטון AI איראני חדש: טראמפ \"נרצח\" בבית הלבן",
+   "link": "https://www.ynet.co.il/news/article/hy7wbrfzqg",
+   "source": "ynet",
+   "ts": "2026-12-30T19:00:14+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "בלבנון טוענים שלא היה נשק על האוטובוס שהותקף בצפון המדינה; \"2 סורים נעצרו\"",
+   "link": "https://www.ynet.co.il/news/article/h1zx9afmme",
+   "source": "ynet",
+   "ts": "2026-12-30T18:47:17+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "שבועיים לפני הדדליין - ובחסות מזג האוויר: חמאס בוחן את צה\"ל",
+   "link": "https://www.maariv.co.il/news/military/article-1404067",
+   "source": "מעריב",
+   "ts": "2026-12-30T17:13:22+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "נתניהו לאיזנקוט: \"לא לוותר על הפלת המשטר באיראן, התוכנית מוכנה\"",
+   "link": "https://www.ynet.co.il/news/article/bkfcfhmz7x",
+   "source": "ynet",
+   "ts": "2026-12-30T16:59:10+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "חשיפה: פיקוד העורף מגבש תוכנית להגנה מנשק כימי מאיראן; צה\"ל: אין איום מיידי",
+   "link": "https://www.ynet.co.il/news/article/sycqoymgml",
+   "source": "ynet",
+   "ts": "2026-12-30T16:52:58+00:00",
+   "cat": "iran"
+  },
   {
    "title": "תיעוד: צה\"ל תקף אוטובס בעיר טריפולי בצפון לבנון",
    "link": "https://www.walla.co.il/news/world/383968676",
@@ -9,10 +100,24 @@
    "cat": "leb"
   },
   {
+   "title": "צה\"ל תקף אוטובוס בלבנון - חיזבאללה ניסה להבריח בו אמל\"ח",
+   "link": "https://www.maariv.co.il/news/military/article-1404024",
+   "source": "מעריב",
+   "ts": "2026-12-30T14:38:43+00:00",
+   "cat": "leb"
+  },
+  {
    "title": "תקיפה חריגה בצפון לבנון: צה\"ל תקף אוטובוס במרחק כ-130 ק\"מ מהגבול",
    "link": "https://www.ynet.co.il/news/article/rkfvu9ffxe",
    "source": "ynet",
    "ts": "2026-12-30T14:37:34+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "אירוע חריג בלבנון: פיצוץ מסתורי באוטובוס באזור טריפולי",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404023",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-30T14:37:10+00:00",
    "cat": "leb"
   },
   {
@@ -2695,111 +2800,6 @@
    "source": "ynet",
    "ts": "2026-12-12T16:20:15+00:00",
    "cat": "iran"
-  },
-  {
-   "title": "8 מחבלים מחמאס חוסלו בעזה, הרוגים ויותר מ-1,600 פצועים בפיצוץ בסרביה | כותרות השבת",
-   "link": "https://www.ynet.co.il/news/article/sk72b0qxxe",
-   "source": "ynet",
-   "ts": "2026-12-12T14:55:39+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "הניצחון על איראן יהיה לנתק את זרועות התמנון",
-   "link": "https://www.ynet.co.il/news/article/rkvtpr9l7e",
-   "source": "ynet",
-   "ts": "2026-12-12T14:26:44+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "לוחם גולני שחשוד בהסתה נגד איזנקוט שוחרר ממעצר לקו בלבנון: \"אין מסוכנות\"",
-   "link": "https://www.ynet.co.il/news/article/syekyhceqe",
-   "source": "ynet",
-   "ts": "2026-12-12T12:41:43+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "טראמפ הציע לאיראן סיוע של 300 מיליון דולר - במשמרות המהפכה נעלבו",
-   "link": "https://www.maariv.co.il/news/world/article-1397802",
-   "source": "מעריב",
-   "ts": "2026-12-12T07:49:38+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "לאחר הדיווחים על ניסיון הסיוע של ארה\"ב - באיראן מכחישים: לא הייתה הצעה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397795",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-12T06:41:12+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הפלסטינים: כדורסלן הנבחרת לשעבר נהרג בתקיפה ישראלית בעזה",
-   "link": "https://www.ynet.co.il/news/article/rysdwwcgqg",
-   "source": "ynet",
-   "ts": "2026-12-12T06:11:35+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "דיווח בעזה: ארבעה הרוגים בתקיפות ישראליות מהבוקר",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397787",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-12T05:28:30+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "מול הים הכחול של לבנון, לוחמי גולני נערכים לאפשרות שהכול יתהפך: \"חיזבאללה ינסה לחזור\"",
-   "link": "https://www.maariv.co.il/news/military/article-1397728",
-   "source": "מעריב",
-   "ts": "2026-12-12T04:00:40+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "שר החוץ המצרי שוחח עם לפיד: \"שואף לעבוד עימו כדי להשיג שינוי חיובי באזור\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397774",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-11T22:01:27+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "מועצת השלום: חיילים מליבריה יצטרפו לכוח הייצוב בעזה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397753",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-11T20:11:36+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "ליבריה תצטרף לכוח הייצוב הבינלאומי בעזה? \"ערכו סיור מקדים בשטח\"",
-   "link": "https://www.ynet.co.il/news/article/r1bxwaflmg",
-   "source": "ynet",
-   "ts": "2026-12-11T19:44:36+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "פגישה מקצועית, ללא עניינים פרסונליים: איזנקוט נפגש עם זיני וגופמן לראשונה כרה\"מ",
-   "link": "https://www.ynet.co.il/news/article/rkemphtxqx",
-   "source": "ynet",
-   "ts": "2026-12-11T18:21:43+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "כ\"ץ תוקף את שר הביטחון ליברמן: עוד לא הורית לחסל מחבל ערבי אחד - ואתה כבר מכה ביהודים בצווים",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397697",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-11T14:02:36+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "נפתלי בנט הפך לכוכב בלבנון: כך סיקרו בעולם הערבי את הקמת הממשלה בישראל",
-   "link": "https://www.maariv.co.il/news/world/article-1397693",
-   "source": "מעריב",
-   "ts": "2026-12-11T13:50:44+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "שב ללשכה: ליברמן מחזיר את צווי המעצר המנהליים | אלה הסוגיות הבוערות שהעלה הרמטכ\"ל",
-   "link": "https://www.ynet.co.il/news/article/ryahyrflmx",
-   "source": "ynet",
-   "ts": "2026-12-11T11:03:48+00:00",
-   "cat": "idf"
   }
  ]
 }
