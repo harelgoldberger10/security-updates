@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-30T08:09:10.239892+00:00",
+ "updated": "2026-12-30T16:03:21.231891+00:00",
  "items": [
+  {
+   "title": "תיעוד: צה\"ל תקף אוטובס בעיר טריפולי בצפון לבנון",
+   "link": "https://www.walla.co.il/news/world/383968676",
+   "source": "וואלה",
+   "ts": "2026-12-30T14:42:49+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "תקיפה חריגה בצפון לבנון: צה\"ל תקף אוטובוס במרחק כ-130 ק\"מ מהגבול",
+   "link": "https://www.ynet.co.il/news/article/rkfvu9ffxe",
+   "source": "ynet",
+   "ts": "2026-12-30T14:37:34+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "הפיצוץ שהסתיר סוד: מי באמת נהרג לצד המדען האיראני?",
+   "link": "https://www.walla.co.il/news/world/383968666",
+   "source": "וואלה",
+   "ts": "2026-12-30T13:57:37+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "כבר לא נהג ומומחה: איראן משנה גרסה על החיסול - ומאשימה לראשונה את ישראל",
+   "link": "https://www.ynet.co.il/news/article/hyq5rwmzxe",
+   "source": "ynet",
+   "ts": "2026-12-30T12:02:23+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "6 גופות מחבלים הוחזרו לסוריה, איזנקוט: אין שיח על נסיגה",
+   "link": "https://www.ynet.co.il/news/article/rjqn98mzmg",
+   "source": "ynet",
+   "ts": "2026-12-30T10:41:00+00:00",
+   "cat": "syr"
+  },
+  {
+   "title": "\"זה משהו חריג\": מבצע \"דלת הקסמים\" להשמדת המתחם של חיזבאללה, בגשם כבד",
+   "link": "https://www.ynet.co.il/news/article/hyejliwfqe",
+   "source": "ynet",
+   "ts": "2026-12-30T08:13:32+00:00",
+   "cat": "leb"
+  },
   {
    "title": "סוריה חוזרת למוקד: ארה\"ב מנסה למנוע התגוששות ישראלית-טורקית על הגבול",
    "link": "https://www.maariv.co.il/news/world/article-1403862",
@@ -2758,48 +2800,6 @@
    "source": "ynet",
    "ts": "2026-12-11T11:03:48+00:00",
    "cat": "idf"
-  },
-  {
-   "title": "הכל על השולחן: \"על הפרק - תוכנית פעולה באיראן של ארצות הברית וישראל\"",
-   "link": "https://www.maariv.co.il/news/military/article-1397636",
-   "source": "מעריב",
-   "ts": "2026-12-11T10:30:02+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "בלי חפיפות במשרדים: ליברמן נפגש עם הרמטכ\"ל, יאיר גולן נועד עם המפכ\"ל",
-   "link": "https://www.ynet.co.il/news/article/bk00hvzklxe",
-   "source": "ynet",
-   "ts": "2026-12-11T07:15:23+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "שר החוץ יאיר לפיד שוחח עם מרקו רוביו - השניים סיכמו להיפגש בקרוב",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397566",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-10T23:00:28+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "אחרי האמירויות: גם שר החוץ של בחריין שוחח עם יאיר לפיד",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397562",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-10T22:23:08+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "יאיר לפיד שוחח עם שר החוץ של האמירויות - והוזמן לביקור רשמי",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397553",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-10T21:37:11+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "נתניהו ב\"פטריוטים\": \"הם ינסו לפטר את גופמן וזיני ולסגור את ערוץ 14\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1397549",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-10T21:20:19+00:00",
-   "cat": "intel"
   }
  ]
 }
