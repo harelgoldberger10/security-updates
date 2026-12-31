@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-31T09:50:40.853538+00:00",
+ "updated": "2026-12-31T17:34:00.903944+00:00",
  "items": [
+  {
+   "title": "\"מלחמה כואבת וכוללת\": איראן מאיימת על כול האזור אם תותקף",
+   "link": "https://www.maariv.co.il/news/world/article-1404449",
+   "source": "מעריב",
+   "ts": "2026-12-31T17:04:35+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "הרמטכ\"ל שובר שתיקה: מגבה את הלוחמים - ותומך בפרקליטות",
+   "link": "https://www.walla.co.il/news/military/383968912",
+   "source": "וואלה",
+   "ts": "2026-12-31T16:47:00+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "הרמטכ\"ל מגבה את המג\"דים שנחקרו בחשד לשימוש ב\"נוהל יתוש\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404436",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-31T16:35:30+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "\"הצבא כולו מאחוריהם, נאסר להשתמש בנוהל יתוש\": גיבוי מהרמטכ\"ל למג\"דים - וגם לפצ\"ר",
+   "link": "https://www.ynet.co.il/news/article/bytex11vzmx",
+   "source": "ynet",
+   "ts": "2026-12-31T16:33:20+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "דובר צבא איראן: \"מלחמה מוגבלת - טעות, לא נסכים לכך\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404426",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-31T16:14:12+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "בזמן שהעיניים נשואות לאיראן: בישראל נערכים לתרחיש אימים בהפתעה מזירה אחרת",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404422",
+   "source": "מעריב מבזקים",
+   "ts": "2026-12-31T16:09:08+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "בעוטף עזה החלו בספירה לאחור: \"נותרו 12 שבועות לפירוק חמאס מנשקו\"",
+   "link": "https://www.ynet.co.il/news/article/ry6dc6mfmx",
+   "source": "ynet",
+   "ts": "2026-12-31T15:40:28+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "האינדיקציות שמעידות שאנחנו מתקרבים למלחמה עם איראן - ואלה שלא",
+   "link": "https://www.ynet.co.il/news/article/byg3ro7gxl",
+   "source": "ynet",
+   "ts": "2026-12-31T15:04:10+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "\"מבסיס חצרים\": התיעודים שפרסמו ההאקרים האיראנים",
+   "link": "https://www.ynet.co.il/news/article/bk4yqcxg7x",
+   "source": "ynet",
+   "ts": "2026-12-31T13:58:50+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "מנסור עבאס בכתבת שער בעיתון איטלקי: \"חמאס ארגון טרור, חד-משמעית\"",
+   "link": "https://www.ynet.co.il/news/article/sylscp7f7x",
+   "source": "ynet",
+   "ts": "2026-12-31T13:40:47+00:00",
+   "cat": "gaza"
+  },
+  {
+   "title": "81% לתקיפה אמריקאית באיראן - ויש תאריך: שוק החיזוי הגדול בעולם מתפוצץ",
+   "link": "https://www.maariv.co.il/news/world/article-1404356",
+   "source": "מעריב",
+   "ts": "2026-12-31T13:38:22+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "העולם מקבל את 2027: בסידני כבר חגגו, הפוגה באוקראינה, חשש מ\"נקמה איראנית\" בניו יורק",
+   "link": "https://www.ynet.co.il/news/article/r1xbm9xgqx",
+   "source": "ynet",
+   "ts": "2026-12-31T11:33:39+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "האיראני שנמלט מציפורני המשטר ל-ynet: \"הכעס הגיע לנקודת רתיחה. לא נכנענו!\"",
+   "link": "https://www.ynet.co.il/news/article/r1cdcqxgmg",
+   "source": "ynet",
+   "ts": "2026-12-31T10:26:54+00:00",
+   "cat": "iran"
+  },
   {
    "title": "ספינות המלחמה שבדרך למזה\"ת - והאיום מטהרן: \"מוכנים למלחמה יותר מאי פעם\"",
    "link": "https://www.ynet.co.il/news/article/r1m111qxg7l",
@@ -2709,97 +2800,6 @@
    "source": "מעריב מבזקים",
    "ts": "2026-12-14T18:01:57+00:00",
    "cat": "idf"
-  },
-  {
-   "title": "גל חיסולים בעזה: צה\"ל סגר חשבון עם האיש ששמר על סינוואר",
-   "link": "https://www.maariv.co.il/news/military/article-1398697",
-   "source": "מעריב",
-   "ts": "2026-12-14T17:32:38+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "השומר והסייען של יחיא ומוחמד סינוואר: צה\"ל ושב\"כ חיסלו שלושה מחבלי חמאס",
-   "link": "https://www.maariv.co.il/breaking-news/article-1398691",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-14T17:08:15+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "טבח ברצועת עזה? הביקוש לטיפולים קוסמטיים ותרופות הרזיה שם רק עולה",
-   "link": "https://www.maariv.co.il/news/world/article-1398679",
-   "source": "מעריב",
-   "ts": "2026-12-14T16:34:41+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "הפרשן הבריטי הבכיר מעריך: גדי איזנקוט ישנה כיוון מול איראן",
-   "link": "https://www.maariv.co.il/news/world/article-1398657",
-   "source": "מעריב",
-   "ts": "2026-12-14T15:20:37+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "אייל זמיר דפק על השולחן בקריה - ואז מפקדי חיל האוויר וחיל הים \"נכנסו ישר למקפיא\"",
-   "link": "https://www.maariv.co.il/news/military/article-1398351",
-   "source": "מעריב",
-   "ts": "2026-12-14T04:00:40+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "חוד החנית של חיל האוויר - מלבנון עד איראן: עשור להגעת מטוסי ה-\"F-35I אדיר\"",
-   "link": "https://www.ynet.co.il/news/article/syqhtv2lql",
-   "source": "ynet",
-   "ts": "2026-12-14T03:12:22+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "חיזבאללה מרגיש מאוים - ומנסה להציב קווים אדומים לממשלת לבנון",
-   "link": "https://www.ynet.co.il/news/theheadline/article/ppftf0oqt",
-   "source": "ynet",
-   "ts": "2026-12-14T03:00:00+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "מסבב נוסף מול איראן עד רעידת אדמה: השינויים בפיקוד העורף שיצילו חיים",
-   "link": "https://www.ynet.co.il/news/article/yokra14988679",
-   "source": "ynet",
-   "ts": "2026-12-14T00:36:26+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "שר החוץ יאיר לפיד שוחח עם שר החוץ הנורווגי: \"בירך אותי על החלפת השלטון\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1398389",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-13T22:20:54+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "הרחק מאור הזרקורים: הקלפים שאיזנקוט עשוי לשלוף מול איראן",
-   "link": "https://www.maariv.co.il/news/politics/article-1398361",
-   "source": "מעריב",
-   "ts": "2026-12-13T20:23:06+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "איזנקוט היה מעדיף שזיני ילך לבד - אבל יימנע מהדחתו בזמן הקרוב | פרשנות",
-   "link": "https://www.ynet.co.il/news/article/ry3nt11ngme",
-   "source": "ynet",
-   "ts": "2026-12-13T20:11:57+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "הערכה: הכטב\"ם שיורט ביום השבעת הממשלה - שוגר מאיראן",
-   "link": "https://www.ynet.co.il/news/article/h1j8rv2lqx",
-   "source": "ynet",
-   "ts": "2026-12-13T19:20:31+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "מעבר לגבול: לוחמי הימ\"מ פשטו על שני יעדים בסוריה",
-   "link": "https://www.maariv.co.il/news/military/article-1398314",
-   "source": "מעריב",
-   "ts": "2026-12-13T18:16:59+00:00",
-   "cat": "syr"
   }
  ]
 }
