@@ -1,6 +1,195 @@
 {
- "updated": "2027-01-02T07:11:22.881216+00:00",
+ "updated": "2027-01-02T14:28:30.965769+00:00",
  "items": [
+  {
+   "title": "מזכ”ל חיזבאללה מאיים: \"חיסול הרמטכ\"ל לא יעבור ללא תגובה\"",
+   "link": "https://www.walla.co.il/news/military/383969153",
+   "source": "וואלה",
+   "ts": "2027-01-02T13:58:52+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "שר החוץ האיראני מודה בפני ה-CNN: לא הייתי בקשר עם חמינאי",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404958",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T13:53:04+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "נעים קאסם מאיים: נגיב על חיסולו של רמטכ\"ל חיזבאללה",
+   "link": "https://www.ynet.co.il/news/article/r13w200imql",
+   "source": "ynet",
+   "ts": "2027-01-02T13:48:56+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "השידור האיראני שנועד לשים סוף לשמועות רק העמיק את התעלומה",
+   "link": "https://www.maariv.co.il/news/world/article-1404948",
+   "source": "מעריב",
+   "ts": "2027-01-02T13:32:46+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "יסכימו למו\"מ? באיראן נערכים לקרב הירושה",
+   "link": "https://www.walla.co.il/news/israel/383969146",
+   "source": "וואלה",
+   "ts": "2027-01-02T12:53:47+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "המבצע באיראן נולד בפסגת מאר-א-לאגו, איזנקוט מקדם אסטרטגיה אחרת | פרשנות",
+   "link": "https://www.ynet.co.il/news/article/s1t00v8lm7l",
+   "source": "ynet",
+   "ts": "2027-01-02T12:37:02+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "חיזבאללה מבקר את התקיפות באיראן - לא ציין האם יצטרף",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404934",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T12:32:19+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "אל תיפלו בפח: התרגיל המלוכלך של איראן",
+   "link": "https://www.walla.co.il/news/israel/383969142",
+   "source": "וואלה",
+   "ts": "2027-01-02T12:27:29+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "ד\"ר עבדאללה אראסתה, מומחה להנדסת חשמל, נהרג עם שתי בנותיו באיראן - טרם ידוע האם היה יעד לתקיפה",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404932",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T12:23:13+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "נט\"ל: עלייה של 200% בפניות לקו הסיוע בעקבות חידוש הירי מאיראן",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404931",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T12:20:41+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "הרמטכ\"ל בבור חיל האוויר לפני התקיפה: \"נכנסים למערכה מורכבת - אבל חיונית\" | תיעוד",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404930",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T12:17:42+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "לא הגרעין ולא נשק כימי: תדהמה בישראל: \"הגורם המרכזי שדחף את טראמפ לרסק את איראן\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404926",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T12:12:34+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "שר החוץ הטורקי שוחח עם עבאס עראקצ'י: מוכנים לתמוך בחידוש המהלכים הדיפלומטיים",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404921",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T12:00:00+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "עיראק: 28 בני אדם נהרגו ו-120 נפצעו מתקיפות איראניות ב-10 מחוזות",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404920",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T11:59:37+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "בכירים באירופה מודאגים מההסלמה באיראן - פדרו סנצ'ס בחר לשתוק",
+   "link": "https://www.maariv.co.il/news/world/article-1404917",
+   "source": "מעריב",
+   "ts": "2027-01-02T11:56:22+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "שר הביטחון אביגדור ליברמן: \"אנחנו 12 שעות לתוך המבצע - אני מצדיע לצה\"ל\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404916",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T11:48:15+00:00",
+   "cat": "gov"
+  },
+  {
+   "title": "צה\"ל תקף את אתר העשרת האורניום בנתנז: \"איראן פעלה בחשאי לשיקומו\"",
+   "link": "https://www.ynet.co.il/news/article/rkyf3uimml",
+   "source": "ynet",
+   "ts": "2027-01-02T11:26:21+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "צה\"ל תקף את אתר הגרעין בנתנז - הגדול ביותר באיראן",
+   "link": "https://www.maariv.co.il/news/military/article-1404905",
+   "source": "מעריב",
+   "ts": "2027-01-02T11:11:27+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "ירי איראני לכל המזרח התיכון: הרוג בדובאי, טילים על סעודיה, פיצוצים מקטאר עד ירדן",
+   "link": "https://www.ynet.co.il/news/article/sk116b8uzql",
+   "source": "ynet",
+   "ts": "2027-01-02T11:06:35+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "הכול היה מוכן עם נתניהו, אבל טראמפ חיכה: התזמון לתקיפה באיראן | בן כספית",
+   "link": "https://www.maariv.co.il/news/opinions/article-1404896",
+   "source": "מעריב",
+   "ts": "2027-01-02T10:52:03+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "גורם ישראלי: \"המבצע לחיסול מוג'תבא הצליח\". באיראן טוענים מנגד: הוא שרד",
+   "link": "https://www.ynet.co.il/news/article/ryhi8numqg",
+   "source": "ynet",
+   "ts": "2027-01-02T10:37:47+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "רשימת האישורים מתחילה: שני הבכירים האיראנים הראשונים שחוסלו בתקיפות",
+   "link": "https://www.maariv.co.il/news/military/article-1404888",
+   "source": "מעריב",
+   "ts": "2027-01-02T10:23:58+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "ממדאני התנגד למבצע באיראן, המשקיע הענק השיב: \"נראה שהתחלנו לחסל את כולם\"",
+   "link": "https://www.maariv.co.il/news/world/article-1404882",
+   "source": "מעריב",
+   "ts": "2027-01-02T09:47:10+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "לא סעודיה ולא קטר: המדינה הערבית נשבעת לנקום באיראן",
+   "link": "https://www.maariv.co.il/news/world/article-1404867",
+   "source": "מעריב",
+   "ts": "2027-01-02T09:20:43+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "\"אתרים שהאויב לא מאמין שזיהינו\": הבכירים באיראן מאיימים - בנק המטרות עודכן",
+   "link": "https://www.maariv.co.il/news/world/article-1404874",
+   "source": "מעריב",
+   "ts": "2027-01-02T09:15:41+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "צה\"ל וארה\"ב גרמו לאיראן \"להתעוור\": \"מכאן הדרך למכת פתיחה בהפתעה הייתה קצרה\"",
+   "link": "https://www.maariv.co.il/news/military/article-1404850",
+   "source": "מעריב",
+   "ts": "2027-01-02T07:59:59+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "כטב\"מים משוטטים צדים אתרי שיגור | מפת התקיפות באיראן",
+   "link": "https://www.ynet.co.il/news/article/bkuusmigqg",
+   "source": "ynet",
+   "ts": "2027-01-02T07:55:48+00:00",
+   "cat": "iran"
+  },
   {
    "title": "זיהוי שיגורים מאיראן: אזעקות צפויות ביהודה, ים המלח ירושלים והנגב",
    "link": "https://www.maariv.co.il/breaking-news/article-1404838",
@@ -2611,195 +2800,6 @@
    "source": "ynet",
    "ts": "2026-12-20T13:34:00+00:00",
    "cat": "iran"
-  },
-  {
-   "title": "אחרי 14 שנות השבתה: פולין חזרה לסוריה",
-   "link": "https://www.maariv.co.il/news/world/article-1400589",
-   "source": "מעריב",
-   "ts": "2026-12-20T12:45:13+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "צה\"ל חיסל אתמול 2 מחבלים חמושים ברצועת עזה לאחר שהתקרבו לקו הצהוב והיוו איום לכוחות",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400578",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-20T12:12:41+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "הרוג במפגן כוח ענק של חיזבאללה בביירות, קאסם מזהיר מ\"חורבן\": \"גרשו את השגריר האמריקני\"",
-   "link": "https://www.ynet.co.il/news/article/s1c7fbr11xe",
-   "source": "ynet",
-   "ts": "2026-12-20T11:43:09+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "תקרית מסתורית באיראן: שני מדענים חוסלו בפיצוץ - אחד מהם קשור לגרעין",
-   "link": "https://www.maariv.co.il/news/world/article-1400569",
-   "source": "מעריב",
-   "ts": "2026-12-20T11:38:12+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "איראן: שני מדענים נהרגו בפיצוץ רכב",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400562",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-20T11:28:16+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "מחכה לאיזנקוט: טראמפ מכוון לשלום עם לבנון - נעים קאסם מחכה בפינה",
-   "link": "https://www.maariv.co.il/news/politics/article-1400444",
-   "source": "מעריב",
-   "ts": "2026-12-20T07:36:16+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "אם איזנקוט יגיע לטראמפ רק כדי לתאם תקיפה באיראן -  זו תהיה החמצה היסטורית | ישראל זיו",
-   "link": "https://www.maariv.co.il/news/opinions/article-1400328",
-   "source": "מעריב",
-   "ts": "2026-12-19T19:00:19+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הלך לעולמו איש העסקים יעקוב אבו אל-קיעאן, שהורשע שמסר מידע לאיראן",
-   "link": "https://www.ynet.co.il/news/article/syolv44zxx",
-   "source": "ynet",
-   "ts": "2026-12-19T17:05:53+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "איראן הודיעה על סגירה של מצר הורמוז עד יום ראשון - בעקבות מזג אוויר סוער",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400262",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-19T14:54:29+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "שר החוץ הנפאלי שישיר חנאל קרא בסוריה ל\"חקירה עצמאית\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400254",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-19T14:37:28+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "התוכנית של ארה\"ב נגד איראן הצליחה. ואז טהרן שינתה אסטרטגיה",
-   "link": "https://www.ynet.co.il/news/article/sjgpk3mwqx",
-   "source": "ynet",
-   "ts": "2026-12-19T13:18:40+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "צה\"ל חיסל שני מחבלי חיזבאללה שנעו על אופנוע סמוך למרחב הביטחוני בדרום לבנון",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400226",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-19T12:49:18+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "בטהרן שכחו את 2006 - בלבנון מזכירים להם מי זה גדי איזנקוט",
-   "link": "https://www.maariv.co.il/news/world/article-1400131",
-   "source": "מעריב",
-   "ts": "2026-12-19T11:06:32+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "בהלה בטהרן: \"40 אלף פצצות במשקל של כ-907 ק\"ג כל אחת - וזה קצה הקרחון\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400201",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-19T10:18:00+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "אחרי עשרות שנים: לבנון שוברת את המחסום של חיזבאללה",
-   "link": "https://www.maariv.co.il/news/world/article-1400193",
-   "source": "מעריב",
-   "ts": "2026-12-19T09:36:49+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "הקונגרס עובר לידי הדמוקרטים - ואחת הדרישות הראשונות נוגעת לאיראן",
-   "link": "https://www.maariv.co.il/news/world/article-1400191",
-   "source": "מעריב",
-   "ts": "2026-12-19T09:15:06+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הגילוי על חמאס ביו\"ש היה צריך לטלטל את המדינה - וזה לא קרה | עמית יגור",
-   "link": "https://www.maariv.co.il/news/opinions/article-1400188",
-   "source": "מעריב",
-   "ts": "2026-12-19T09:03:18+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "בפיקוד המרכז העלו הלילה את רמת הכוננות ותגברו כוחות בגזרה",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400162",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-19T06:09:10+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "טראמפ ביקש מאיזנקוט להקדים את הביקור – ואז הגיעה השאלה על איראן",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400144",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-19T04:33:52+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "איזנקוט מתכנן מהלך חסר תקדים בשב\"כ - דוד זיני עשוי לשלם את המחיר | פרסום ראשון",
-   "link": "https://www.maariv.co.il/news/politics/article-1400102",
-   "source": "מעריב",
-   "ts": "2026-12-19T04:00:39+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "לא איראן ולא טורקיה: יש לישראל איום קיומי חדש: \"אירוע חריג בקנה מידה עולמי\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400133",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-18T21:44:16+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "דובר צה\"ל: בעזה, מספר חשודים חצו את הקו הצהוב ונהגו באופן חשוד, הותקפו - זוהו פגיעות",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400125",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-18T21:13:04+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "החריף את הטון בנוגע לאיראן, ביקש לראות תוצאות בעזה: המסר של שר החוץ הגרמני לאיזנקוט",
-   "link": "https://www.maariv.co.il/news/politics/article-1400113",
-   "source": "מעריב",
-   "ts": "2026-12-18T19:13:34+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "הפתח של איזנקוט: אחרי שנכשל באיראן - טראמפ מהמר הכול על סעודיה-ישראל",
-   "link": "https://www.maariv.co.il/news/politics/article-1400107",
-   "source": "מעריב",
-   "ts": "2026-12-18T18:33:17+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "מועצת הביטחון אישרה את ההחלטה שתאפשר ליוניפי\"ל להמשיך לפעול בלבנון",
-   "link": "https://www.ynet.co.il/news/article/hksdblqzqg",
-   "source": "ynet",
-   "ts": "2026-12-18T18:01:51+00:00",
-   "cat": "leb"
-  },
-  {
-   "title": "רה\"מ איזנקוט נפגש עם רה\"מ הודו, מודי: \"מניעת התגרענותה של איראן - בראש סדר העדיפויות הישראלי\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400104",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-18T17:46:59+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הלבנונים \"הגשימו חלום\": שתו בירה בת\"א עם הקצין הבכיר - והכעיסו את חיזבאללה | תיעוד",
-   "link": "https://www.ynet.co.il/news/article/h1ef0qzwql",
-   "source": "ynet",
-   "ts": "2026-12-18T17:35:25+00:00",
-   "cat": "leb"
   }
  ]
 }
