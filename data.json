@@ -1,11 +1,158 @@
 {
- "updated": "2027-01-02T00:40:48.115367+00:00",
+ "updated": "2027-01-02T07:11:22.881216+00:00",
  "items": [
+  {
+   "title": "זיהוי שיגורים מאיראן: אזעקות צפויות ביהודה, ים המלח ירושלים והנגב",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404838",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T07:02:13+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "מוג'תבא ושבעת הבכירים: רשימת החיסול במשטר האיראני",
+   "link": "https://www.walla.co.il/news/world/383969075",
+   "source": "וואלה",
+   "ts": "2027-01-02T06:52:00+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "ראשי המודיעין בארה\"ב: איראן האיצה את פיתוח הנשק הכימי לפני התקיפות",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404837",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T06:49:53+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "סבא\"א: ביקשנו מאיראן עידכון בנוגע לבטיחות גרעינית - טרם התקבלה תגובה",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404835",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T06:46:52+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "הרמטכ\"ל קיים הערכת מצב משותפת עם מפקד סנטקום - על תוכניות ליממה הקרובה",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404829",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T06:14:31+00:00",
+   "cat": "idf"
+  },
+  {
+   "title": "דונלד טראמפ מסביר את היציאה למבצע נגד איראן: \"רצונם העז הוא להרוג את כולנו\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404826",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T06:02:26+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "הבית הלבן חושף: איראן תכננה להתנקש בטראמפ",
+   "link": "https://www.walla.co.il/news/world/383969081",
+   "source": "וואלה",
+   "ts": "2027-01-02T06:02:23+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "איראן: ישראל וארה\"ב תקפו מכרה נחושת ומפעל טיטניום",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404825",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T05:57:32+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "מטח נוסף מאיראן, אזעקות צפויות גם בצפון, ים המלח, העוטף וירושלים",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404819",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T05:35:54+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "השיגורים מאיראן - אזעקות צפויות גם בצפון הארץ",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404816",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T05:31:31+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "זוהו שיגורים מאיראן - אזעקות צפויות במרכז הארץ ובשומרון",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404815",
+   "source": "מעריב מבזקים",
+   "ts": "2027-01-02T05:28:53+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "גם בביירות: תוכניות ההתקפה של צה״ל - והאזהרה לחיזבאללה",
+   "link": "https://www.ynet.co.il/news/article/syuwxjlmmg",
+   "source": "ynet",
+   "ts": "2027-01-02T03:54:34+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "תדהמה באיראן מעוצמת התקיפות: \"כזה דבר עוד לא היה\"",
+   "link": "https://www.maariv.co.il/news/world/article-1404799",
+   "source": "מעריב",
+   "ts": "2027-01-02T03:43:59+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "באיראן הודיעו: מתקן הגרעין הותקף",
+   "link": "https://www.walla.co.il/news/world/383969063",
+   "source": "וואלה",
+   "ts": "2027-01-02T03:20:13+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "טראמפ רוצה להחזיר את איראן למו\"מ, וחמינאי היה המכשול",
+   "link": "https://www.ynet.co.il/news/article/byhnjphgme",
+   "source": "ynet",
+   "ts": "2027-01-02T02:28:40+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "פאניקה בלבנון מישראל: תושבי הדאחייה בורחים; רה\"מ מתחנן לחיזבאללה",
+   "link": "https://www.maariv.co.il/news/military/article-1404786",
+   "source": "מעריב",
+   "ts": "2027-01-02T02:20:09+00:00",
+   "cat": "leb"
+  },
+  {
+   "title": "מטרת העל הגיעה: חיל האוויר מגהץ את השמיים בטהרן",
+   "link": "https://www.maariv.co.il/news/military/article-1404779",
+   "source": "מעריב",
+   "ts": "2027-01-02T01:42:24+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "צבא ארה\"ב חושף: האי האיראני שעליו הוטלה ״אם כל הפצצות״",
+   "link": "https://www.walla.co.il/news/world/383969048",
+   "source": "וואלה",
+   "ts": "2027-01-02T01:21:00+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "לראשונה באיראן: ארה\"ב השתמשה ב\"אם כל הפצצות\" על אי של משמרות המהפכה | תיעוד",
+   "link": "https://www.ynet.co.il/news/article/hkmo2abfml",
+   "source": "ynet",
+   "ts": "2027-01-02T01:12:54+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "נתב\"ג נסגר, המטוסים מפונים: המלחמה עם איראן משביתה את התעופה",
+   "link": "https://www.walla.co.il/travel/news-travel/383969043",
+   "source": "וואלה",
+   "ts": "2027-01-02T01:02:13+00:00",
+   "cat": "iran"
+  },
   {
    "title": "הדמוקרטים זועמים על המלחמה עם איראן: \"חייבת להסתיים מיד\"",
    "link": "https://www.walla.co.il/news/world/383969041",
    "source": "וואלה",
    "ts": "2027-01-02T00:32:00+00:00",
+   "cat": "iran"
+  },
+  {
+   "title": "נציגו של חמינאי האב: באיראן מאשרים - הבכיר האיראני חוסל",
+   "link": "https://www.walla.co.il/news/world/383969040",
+   "source": "וואלה",
+   "ts": "2027-01-02T00:29:56+00:00",
    "cat": "iran"
   },
   {
@@ -2653,153 +2800,6 @@
    "source": "ynet",
    "ts": "2026-12-18T17:35:25+00:00",
    "cat": "leb"
-  },
-  {
-   "title": "הרמטכ\"ל הרחיב את האיסור: עוצר ירי ארטילרי ומרגמות שלא נגד אויב - בכל הגזרות",
-   "link": "https://www.ynet.co.il/news/article/ip65e2fgs",
-   "source": "ynet",
-   "ts": "2026-12-18T13:04:18+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "איזנקוט לראשי הרשויות בעוטף: \"לא רואה את היערכות צה\"ל בעזה מסתיימת בטווח הנראה לעין\"",
-   "link": "https://www.ynet.co.il/news/article/hyuli9fbxg",
-   "source": "ynet",
-   "ts": "2026-12-18T12:07:41+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "ראש הממשלה איזנקוט באוגדת עזה: \"צה\"ל הוא תעודת הביטוח של מדינת ישראל\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400046",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-18T11:55:46+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "שר החוץ יאיר לפיד נפגש הבוקר עם מייסד ארגון \"המטבח העולמי\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400045",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-18T11:51:53+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "ראש עיריית שדרות בביקורת על איזנקוט: \"לא מקובל עלי לתת שנה וחצי למציאות בה חמאס יושמד\"",
-   "link": "https://www.maariv.co.il/news/politics/article-1400034",
-   "source": "מעריב",
-   "ts": "2026-12-18T11:03:05+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "כל הרמזים הובילו לאיראן - 181 כטב\"מים נתפסו ליד בגדאד",
-   "link": "https://www.maariv.co.il/news/world/article-1400022",
-   "source": "מעריב",
-   "ts": "2026-12-18T10:19:03+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "במערכה נרחבת נגד ארגוני הטרור חמאס וגא\"פ: מאות פעילויות בוצעו ותוחקרו יותר מ-1,000 חשודים",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400006",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-18T09:38:17+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "מזל טוב לגדעון סער - הדרך למימוש החלום הגדול שלו נפתחת מחדש | בן כספית",
-   "link": "https://www.maariv.co.il/news/opinions/article-1399936",
-   "source": "מעריב",
-   "ts": "2026-12-18T06:00:39+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "ראש המוסד הבא צריך להיות בוגי יעלון | משה נסטלבאום",
-   "link": "https://www.maariv.co.il/news/opinions/article-1399938",
-   "source": "מעריב",
-   "ts": "2026-12-18T04:00:39+00:00",
-   "cat": "intel"
-  },
-  {
-   "title": "\"נתניהו מנסה לחולל מלחמת אזרחים שתחזיר אותו לשלטון\"",
-   "link": "https://www.ynet.co.il/news/article/yokra14993305",
-   "source": "ynet",
-   "ts": "2026-12-17T22:00:00+00:00",
-   "cat": "gov"
-  },
-  {
-   "title": "סינוואר פירט איך ישראל וקטאר הצילו את חמאס: \"עשרות אלפים הפגינו, היינו בסכנה אמיתית\"",
-   "link": "https://www.ynet.co.il/news/article/yokra14991677",
-   "source": "ynet",
-   "ts": "2026-12-17T22:00:00+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "האסון הכבד בדרום סוריה: בצה\"ל הבינו את הסיבה שהובילה אליו",
-   "link": "https://www.maariv.co.il/news/military/article-1399869",
-   "source": "מעריב",
-   "ts": "2026-12-17T18:24:20+00:00",
-   "cat": "syr"
-  },
-  {
-   "title": "המסר לבכיר חמאס בכלא, רגע לפני 7/10: \"דבר גדול עומד להתרחש\" | פרטים חדשים",
-   "link": "https://www.ynet.co.il/news/article/ry5xypzbxx",
-   "source": "ynet",
-   "ts": "2026-12-17T17:53:55+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "שחקנית חדשה בתוכנית טראמפ? המדינה ששוקלת לשלוח כוחות לעזה",
-   "link": "https://www.maariv.co.il/news/world/article-1399854",
-   "source": "מעריב",
-   "ts": "2026-12-17T17:35:46+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "הרמטכ\"ל זמיר על סוגיית הגיוס: \"צורכי צה\"ל לא השתנו וכך גם עמדתי\"",
-   "link": "https://www.maariv.co.il/news/politics/article-1399845",
-   "source": "מעריב",
-   "ts": "2026-12-17T17:04:57+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "שיא חדש במלחמה: ההסלמה של איראן - והחשד ל\"מתקפת מסר\" חות'ית שהטביעה ספינה",
-   "link": "https://www.ynet.co.il/news/article/ryu9puzwml",
-   "source": "ynet",
-   "ts": "2026-12-17T16:26:54+00:00",
-   "cat": "iran"
-  },
-  {
-   "title": "הרמטכ\"ל אייל זמיר משיב לביקורת: \"צה\"ל אינו ממתין ומביט מהצד\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1399835",
-   "source": "מעריב מבזקים",
-   "ts": "2026-12-17T16:23:41+00:00",
-   "cat": "idf"
-  },
-  {
-   "title": "מה שהחל במעצר של חמישה מחבלים בשכם חשף את הסוד של חמאס בכלא הישראלי",
-   "link": "https://www.maariv.co.il/news/law/article-1399810",
-   "source": "מעריב",
-   "ts": "2026-12-17T16:00:16+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "תשתית ענק של חמאס נחשפה: האישום נגד המחבל הבכיר - וההכנות ל\"יום פקודה\"",
-   "link": "https://www.ynet.co.il/news/article/hj011md11bxg",
-   "source": "ynet",
-   "ts": "2026-12-17T15:58:00+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "נתניהו בלם ולפיד האשים: המהלך בעזה שמעורר דאגה בישראל הפך לרשמי",
-   "link": "https://www.maariv.co.il/news/world/article-1399783",
-   "source": "מעריב",
-   "ts": "2026-12-17T14:03:24+00:00",
-   "cat": "gaza"
-  },
-  {
-   "title": "הסכם \"משטרת עזה\", באישור ישראל: מאות פלסטינים יישלחו לאימונים במצרים",
-   "link": "https://www.ynet.co.il/news/article/bj1p5ubbxg",
-   "source": "ynet",
-   "ts": "2026-12-17T13:25:13+00:00",
-   "cat": "gaza"
   }
  ]
 }
